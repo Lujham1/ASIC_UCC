@@ -66,11 +66,12 @@
       "bbox_um": "(0.6,0.895;3.54,1.405)"
     },
     {
-      "name": "body_vdd",
+      "name": "power_grid_vdd",
       "pcell": "via_stack",
       "parameters": {
         "b_layer": "Activ",
-        "t_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "TopMetal2",
         "vn_columns": 9,
         "vn_rows": 1,
         "vt1_columns": 1,
@@ -79,17 +80,18 @@
         "vt2_rows": 1
       },
       "origin_um": [
-        2.03,
+        2.07,
         4.595
       ],
-      "bbox_um": "(0.52,4.445;3.54,4.745)"
+      "bbox_um": "(0.285,3.595;3.855,5.595)"
     },
     {
-      "name": "body_gnd",
+      "name": "power_grid_gnd",
       "pcell": "via_stack",
       "parameters": {
         "b_layer": "Activ",
-        "t_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "TopMetal2",
         "vn_columns": 9,
         "vn_rows": 1,
         "vt1_columns": 1,
@@ -98,16 +100,17 @@
         "vt2_rows": 1
       },
       "origin_um": [
-        2.03,
+        2.07,
         0.595
       ],
-      "bbox_um": "(0.52,0.445;3.54,0.745)"
+      "bbox_um": "(0.285,-0.405;3.855,1.595)"
     },
     {
       "name": "gate_Mtop",
       "pcell": "via_stack",
       "parameters": {
         "b_layer": "GatPoly",
+        "cdf_version": "8",
         "t_layer": "Metal2",
         "vn_columns": 1,
         "vn_rows": 1,
@@ -127,6 +130,7 @@
       "pcell": "via_stack",
       "parameters": {
         "b_layer": "GatPoly",
+        "cdf_version": "8",
         "t_layer": "Metal3",
         "vn_columns": 1,
         "vn_rows": 1,
@@ -146,6 +150,7 @@
       "pcell": "via_stack",
       "parameters": {
         "b_layer": "Metal1",
+        "cdf_version": "8",
         "t_layer": "Metal2",
         "vn_columns": 1,
         "vn_rows": 1,
@@ -159,44 +164,6 @@
         1.735
       ],
       "bbox_um": "(3.245,1.63;3.535,1.84)"
-    },
-    {
-      "name": "power_grid_vdd",
-      "pcell": "via_stack",
-      "parameters": {
-        "b_layer": "Metal1",
-        "t_layer": "TopMetal2",
-        "vn_columns": 1,
-        "vn_rows": 1,
-        "vt1_columns": 1,
-        "vt1_rows": 1,
-        "vt2_columns": 1,
-        "vt2_rows": 1
-      },
-      "origin_um": [
-        2.07,
-        4.595
-      ],
-      "bbox_um": "(1.07,3.595;3.07,5.595)"
-    },
-    {
-      "name": "power_grid_gnd",
-      "pcell": "via_stack",
-      "parameters": {
-        "b_layer": "Metal1",
-        "t_layer": "TopMetal2",
-        "vn_columns": 1,
-        "vn_rows": 1,
-        "vt1_columns": 1,
-        "vt1_rows": 1,
-        "vt2_columns": 1,
-        "vt2_rows": 1
-      },
-      "origin_um": [
-        2.07,
-        0.595
-      ],
-      "bbox_um": "(1.07,-0.405;3.07,1.595)"
     }
   ],
   "manual_cut_count": 0,
@@ -205,6 +172,6 @@
     "Metal2": "horizontal",
     "Metal3": "vertical"
   },
-  "power_grid_access": "VDD and GND have editable Metal1-to-TopMetal2 via_stack landing cells.",
+  "power_grid_access": "VDD and GND each use one editable Activ-to-TopMetal2 via_stack.",
   "tiling": "Not declared abutment-clean. Power-grid landing positions require integrator review."
 }

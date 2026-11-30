@@ -1,6 +1,6 @@
 {
   "layout": "Enfoque_B/klayout/ref_vbias.gds",
-  "layout_sha256": "c6abcb65b37a3f668092c393b37759a03b1421854a8bc077814d7f7f85206b80",
+  "layout_sha256": "b6f7bafc987726216b9912df1fadcbbdf883429276bfc8d1fb7c188de64e590e",
   "pdk_commit": "cb743f75aabc96e30450e9e53afc8d3c4867e5e2",
   "reference": "Enfoque_B/xschem/celdas/ref_vbias.sch; netlist exported by Xschem",
   "drc": {
@@ -9,7 +9,7 @@
     "rules": {},
     "mode": "flat",
     "density": false,
-    "antenna": false,
+    "antenna": true,
     "extra_rules": true
   },
   "lvs": {
@@ -17,7 +17,7 @@
     "disable_tap_extraction": true,
     "implicit_connections": false
   },
-  "run_dir": "Enfoque_B/klayout/verification/ref_vbias/revision_20261128/compactacion_2/20261128T211522Z",
+  "run_dir": "Enfoque_B/klayout/verification/ref_vbias/stack_directo/candidate01/20261130T205329Z",
   "notes": [
     "Power Grid landing locations and abutment require integrator approval.",
     "Device sizes and connectivity follow the schematic; no new analog simulation."

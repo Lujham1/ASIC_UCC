@@ -1,6 +1,6 @@
 # ref_vbias — revision de layout
 
-Revision del layout entregado en el commit `6f585f0`, segun la devolucion de Lauti.
+Revision de los accesos de alimentacion de acuerdo con la devolucion de Lauti.
 
 ## Circuito conservado
 
@@ -15,12 +15,11 @@ Se conserva el nombre local `vdd` del esquema. La conexion al dominio de aliment
 
 ## Correcciones aplicadas
 
-- `ntap1` y `ptap1` reemplazados por via_stack Activ -> Metal1. Los dos arrays son de 9 x 1 contactos: Activ de 3.02 x 0.30 um, similar al ancho fisico maximo de los dispositivos (2.94 um).
+- Una unica PCell via_stack de Active a TopMetal2 para `vdd` y otra para `gnd`. Cada pila incluye el contacto de cuerpo y todas las transiciones de metal. Los dos arrays conservan 9 x 1 contactos y Active de 3.02 x 0.30 um.
 - Contacto de cuerpo del PMOS dentro del NWell continuo; contacto de sustrato del NMOS encerrado en pSD, sobre el sustrato P.
 - Accesos a gates y cambios entre metales con via_stack originales del PDK. No hay cortes Cont/Via dibujados directamente en la celda superior. Los contactos internos que ya traen las PCells MOS siguen intactos.
 - Metal1 reservado a tres conexiones internas rectas entre dispositivos y contactos; sin los recorridos con vueltas de la version anterior.
 - Metal2 horizontal para unir el PMOS en diodo con vbias; Metal3 vertical para unir el gate del NMOS directamente con VDD.
-- Dos via_stack Metal1 -> TopMetal2 sobre las barras de alimentacion, para que el integrador acceda desde la Power Grid. Los stacks incluyen todos los metales intermedios. Sus areas de aterrizaje no son pistas de ruteo ni la Power Grid del chip.
 - Conductores de refuerzo donde se requieren por area minima. Son parches de metal; los contactos y vias pertenecen siempre a PCells via_stack.
 - Contactos de gate acercados a ambos transistores: la distancia entre el corte Cont sobre GatPoly y el Activ del canal es 0.14 um, minimo de la regla Cnt.e. El acceso marcado del NMOS se acerco 0.355 um; el del PMOS, 0.280 um respecto de su Activ.
 - Se compacto tambien la separacion entre los dispositivos y las barras de alimentacion. Se respetan 0.18 um entre polys independientes, 0.30 um desde pSD al gate efectivo del NMOS y 2.00 um entre los accesos de TopMetal2 de VDD/GND. Las dimensiones electricas W/L y las conexiones no cambian.
@@ -43,11 +42,11 @@ La posicion definitiva de los accesos de Power Grid requiere revision de Lauti. 
 
 Consultar `validacion.json` para el SHA256 exacto del GDS y los resultados:
 
-- DRC con el PDK fijado, modo Flat, sin densidad ni antena, segun el procedimiento de los videos. Incluye reglas principales y extra.
+- DRC con el PDK fijado, modo Flat. Incluye reglas principales, extra y antena. La densidad se verifica al integrar.
 - LVS contra el netlist exportado directamente del esquematico original con Xschem; top `ref_vbias`, pines `vbias`, `vdd`, `gnd`. Se omite la extraccion de taps como dispositivos adicionales; las conexiones de cuerpos siguen comprobadas. No se usan uniones implicitas ni se ignoran diferencias de pines.
 - `bash scripts/setup.sh --check` paso sin errores durante esta revision.
 
-Los reportes completos de esta compactacion estan dentro de `Enfoque_B/klayout/verification/ref_vbias/revision_20261128/compactacion_2/20261128T211522Z/`, carpeta ignorada por Git. DRC: 0 violaciones. LVS: netlists coincidentes. Las verificaciones de antena/densidad a nivel chip y la integracion quedan pendientes.
+Los reportes y las capturas de KLayout estan en el directorio indicado en `run_dir` de `validacion.json`. DRC: 0 violaciones. LVS: netlists coincidentes.
 
 ## Abrir
 
