@@ -1,0 +1,26 @@
+{
+  "layout": "Enfoque_B/klayout/pwr_sw.gds",
+  "layout_sha256": "fac23063ea1539b4c0b0b9e373dc80160b2767831bdc7689716418332a829545",
+  "pdk_commit": "cb743f75aabc96e30450e9e53afc8d3c4867e5e2",
+  "reference": "Enfoque_B/xschem/celdas/pwr_sw.sch; netlist exported by Xschem",
+  "drc": {
+    "status": "PASS",
+    "violations": 0,
+    "rules": {},
+    "mode": "flat",
+    "density": false,
+    "antenna": true,
+    "extra_rules": true
+  },
+  "lvs": {
+    "status": "PASS",
+    "disable_tap_extraction": true,
+    "combine_devices": true,
+    "implicit_connections": false
+  },
+  "run_dir": "Enfoque_B/klayout/verification/pwr_sw/revision_lineamientos/candidate01/20261130T204226Z",
+  "notes": [
+    "Power Grid landing locations and abutment require integrator approval.",
+    "Device sizes and connectivity follow the schematic; no new analog simulation."
+  ]
+}
