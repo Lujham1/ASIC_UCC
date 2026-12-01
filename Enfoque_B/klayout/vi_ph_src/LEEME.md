@@ -39,6 +39,8 @@ Se corrió con los scripts del PDK fijado, contra la netlist exportada de Xschem
 - LVS (`run_lvs.py --disable_tap_extraction`): `Comparison mode: PASS (netlists match)`. La netlist extraída tiene `n_tr` como nodo propio entre `MTR2` y `MTR3`, con los W y L del esquema.
 - DRC (`run_drc.py --antenna --no_density`, modo `deep`): sin violaciones.
 
+Capturas de los navegadores de KLayout con el final de cada registro: [`DRC_vi_ph.png`](DRC_vi_ph.png) · [`LVS_vi_ph.png`](LVS_vi_ph.png).
+
 No se verificó la densidad, que se resuelve a nivel TOP.
 
 ## Pendiente

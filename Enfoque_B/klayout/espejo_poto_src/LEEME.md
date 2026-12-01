@@ -39,6 +39,8 @@ Se corrió con los scripts del PDK fijado, contra la netlist exportada de Xschem
 - LVS (`run_lvs.py --disable_tap_extraction`): `Comparison mode: PASS (netlists match)`.
 - DRC (`run_drc.py --antenna --no_density`, modo `deep`): sin violaciones.
 
+Capturas de los navegadores de KLayout con el final de cada registro: [`DRC_espejo_poto.png`](DRC_espejo_poto.png) · [`LVS_espejo_poto.png`](LVS_espejo_poto.png).
+
 No se verificó la densidad, que según Lautaro se resuelve a nivel TOP.
 
 ## Pendiente
