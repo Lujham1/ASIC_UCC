@@ -1,0 +1,36 @@
+{
+  "ctat": {
+    "raw_header": [
+      "Title: ** sch_path: /foss/designs/asic_ucc/enfoque_a/xschem/tb/tb_ctat_ornella_listo.sch",
+      "Date: Fri Dec  4 14:05:46  2026",
+      "Command: ngspice-47, Build Mon Nov 23 15:53:18 UTC 2026",
+      "Plotname: Transient Analysis",
+      "Flags: real",
+      "No. Variables: 37",
+      "No. Points: 31830"
+    ],
+    "measurements_V": {
+      "reparto_phi1": 0.3703184,
+      "carga_phi2": 0.6000000000000001
+    }
+  },
+  "ptat": {
+    "raw_header": [
+      "Title: ** sch_path: /foss/designs/asic_ucc/enfoque_a/xschem/tb/tb_ptat_ornella_listo.sch",
+      "Date: Fri Dec  4 14:20:24  2026",
+      "Command: ngspice-47, Build Mon Nov 23 15:53:18 UTC 2026",
+      "Plotname: Transient Analysis",
+      "Flags: real",
+      "No. Variables: 43",
+      "No. Points: 31977"
+    ],
+    "measurements_V": {
+      "top_phi1": 0.501405,
+      "bot_phi1": 0.4000023,
+      "cap_phi1": 0.1014027,
+      "top_phi2": 0.6000027000000001,
+      "bot_phi2": 0.5000028000000001,
+      "cap_phi2": 0.09999996
+    }
+  }
+}
