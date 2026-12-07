@@ -4,12 +4,18 @@ Grupo: Ornella Ferrero, Victorio y Felipe. Evidencias funcionales ejecutadas por
 
 Se entregan las dos celdas asignadas, usando la TG `Ll` existente, con bancos de prueba y evidencias. Esta es una entrega para revisión del integrador: **la densidad global sigue pendiente** a cargo de Lauti según su indicación. No se presenta como cierre completo del chip ni como DRC completo limpio.
 
+## Revisión del 07/12/2026
+
+Las salidas `vctat`, `top` y `bot` quedaron en Metal4 con sus pines y etiquetas en esa capa. El ruteo usa `via_stack` de SG13_dev y se retiraron tres transiciones sobrantes en los extremos de las entradas. Se conservaron la geometría y la posición de los dispositivos.
+
+En estos GDS pasan el LVS estricto y el DRC de geometría y antena. El DRC se completó en modo plano con el PDK fijado, tras un cierre de KLayout en modo jerárquico. El DRC completo conserva las mismas reglas de densidad pendientes. Los informes vigentes y los SHA-256 están en `reportes/`.
+
 ## Archivos del bloque
 
 - [`ctat_div.gds`](../../../Enfoque_A/klayout/ctat_div.gds): tres TG, Ca2 de aproximadamente 1.6 pF y Ca1 de aproximadamente 1.0 pF.
 - [`ptat_stage.gds`](../../../Enfoque_A/klayout/ptat_stage.gds): tres TG y Cb de aproximadamente 0.8 pF; una celda reutilizable en las tres instancias del bandgap.
 - [`tb_ctat_ornella_listo.sch`](../../../Enfoque_A/xschem/tb/tb_ctat_ornella_listo.sch) y [`tb_ptat_ornella_listo.sch`](../../../Enfoque_A/xschem/tb/tb_ptat_ornella_listo.sch): bancos completos para ngspice.
-- `capturas/`: DRC, LVS, curvas y mediciones de las simulaciones ejecutadas.
+- `capturas/`: curvas y mediciones de las simulaciones de esquema, más capturas históricas de DRC/LVS de la entrega del 05/12.
 - `reportes/`: registros completos de DRC/LVS y conectividad. Los `.txt` son copias de los registros generados, con finales LF y espacios finales normalizados, para no incluir salidas `.log` ignoradas por el repositorio.
 - `mediciones.csv` y `mediciones.json`: valores leídos directamente de las mediciones escalares de los RAW de las ejecuciones de Ornella.
 
@@ -17,7 +23,7 @@ El banco manual incompleto, los respaldos y los RAW grandes se conservan localme
 
 ## Criterios de layout aplicados
 
-Se aplicaron las indicaciones posteriores del integrador: M2 horizontal y M3 vertical para ruteos nuevos; M1 para dispositivos y accesos locales; señales de 0.20 µm con pads/vías del tamaño requerido por el PDK; entradas a la derecha y salidas arriba; acceso corto a los MIM y descenso a metales internos; sin marcadores `no fill`; contactos a bulk de las TG reutilizados y MOS LV conservados. VDD se distribuye por TM1 de 1.64 µm y GND por TM2 de 2.00 µm.
+Se aplicaron las indicaciones posteriores del integrador: M2 horizontal y M3 vertical para ruteos nuevos; M1 para dispositivos y accesos locales; señales de 0.20 µm con pads/vías del tamaño requerido por el PDK; entradas a la derecha y salidas arriba en M4; acceso corto a los MIM y descenso a metales internos; sin marcadores `no fill`; contactos a bulk de las TG reutilizados y MOS LV conservados. VDD se distribuye por TM1 de 1.64 µm y GND por TM2 de 2.00 µm.
 
 No se modificaron los esquemas originales de las celdas, `Ll.gds`, TOP, PDK ni configuración del entorno. Se conservaron las dimensiones y posiciones de TG y capacitores.
 
@@ -30,7 +36,7 @@ No se modificaron los esquemas originales de las celdas, `Ll.gds`, TOP, PDK ni c
 | DRC completo con densidad | Pendiente: reglas de densidad | Pendiente: reglas de densidad |
 | Prueba funcional de esquema, TT / 25 °C | Ejecutada | Ejecutada |
 
-El DRC geométrico incluye antena (`--no_density --antenna`); los informes vacíos de las capturas corresponden a ese alcance. También se corrió el DRC completo y se adjuntan sus resultados: PTAT deja AFil.g, GFil.g, M1.j, M2.j, M3.j, M4.j y TM2.c; CTAT agrega M5.k (densidad máxima global de Metal5). No se ocultaron esos resultados ni se agregó relleno arbitrario. Densidad y relleno global los resuelve el integrador según su mensaje.
+El DRC geométrico incluye antena (`--no_density --antenna`); los informes vigentes de geometría y antena corresponden a ese alcance. También se corrió el DRC completo y se adjuntan sus resultados: PTAT deja AFil.g, GFil.g, M1.j, M2.j, M3.j, M4.j y TM2.c; CTAT agrega M5.k (densidad máxima global de Metal5). No se ocultaron esos resultados ni se agregó relleno arbitrario. Densidad y relleno global los resuelve el integrador según su mensaje.
 
 `bash scripts/setup.sh --check` pasó con el PDK fijado en `cb743f75`; se adjunta la salida de la comprobación.
 
@@ -78,7 +84,9 @@ En el contenedor, cargar `SOURCEME`, entrar a `Enfoque_A/xschem` y abrir uno de 
 - Se conservaron los MOS LV y contactos indicados por Lauti; las pruebas no constituyen una certificación de fiabilidad eléctrica.
 - Estas son pruebas del esquema con entradas impuestas: no prueban coeficiente térmico CTAT/PTAT ni incluyen los parásitos de interconexión del layout. No se afirma PEX ni validación integrada completa del bandgap/chip.
 
-## Capturas de DRC y LVS
+## Capturas históricas del 05/12
+
+Las cuatro capturas siguientes corresponden a la versión previa. Para verificar los GDS del 07/12, consultar los informes actualizados en `reportes/`.
 
 ![CTAT DRC geometría y antena](capturas/ctat_div_DRC_geometria_antena.png)
 ![CTAT LVS](capturas/ctat_div_LVS.png)

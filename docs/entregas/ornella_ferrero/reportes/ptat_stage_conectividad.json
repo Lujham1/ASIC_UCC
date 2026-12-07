@@ -1,65 +1,54 @@
 {
-  "source_sha256": "f2cdfe06aaa94e0fc95fec6b8c68e59f89de3aba716f6908849aba23355ca894",
-  "layout": "ptat_stage",
-  "no_fill_remaining": 0,
-  "removed_nofill_shapes": 9,
-  "device_geometry_and_placement_unchanged": true,
-  "connections": {
-    "top": [
-      "CAP0_PLUS",
-      "TG2_A",
-      "top"
-    ],
-    "bot": [
-      "CAP0_MINUS",
-      "TG0_A",
-      "TG1_A",
-      "bot"
-    ],
-    "top_prev": [
-      "TG0_B",
-      "TG2_B",
-      "top_prev"
-    ],
-    "bot_prev": [
-      "TG1_B",
-      "bot_prev"
-    ],
-    "vp2": [
-      "TG1_S",
-      "TG2_S",
-      "vp2"
-    ],
-    "vp2b": [
-      "TG1_Sn",
-      "TG2_Sn",
-      "vp2b"
-    ],
-    "vp1": [
-      "TG0_S",
-      "vp1"
-    ],
-    "vp1b": [
-      "TG0_Sn",
-      "vp1b"
-    ],
-    "gnd": [
-      "TG0_gnd",
-      "TG1_gnd",
-      "TG2_gnd",
-      "gnd"
-    ],
-    "vdd2x": [
-      "TG0_vdd",
-      "TG1_vdd",
-      "TG2_vdd",
-      "vdd2x"
-    ]
+  "cell": "ptat_stage",
+  "source_sha256": "739b7bdee872bfeecb4eecbe52d37d2e524963b3842e603a5b4db91ba19341b3",
+  "output_sha256": "0758b1107074e787a4ad6b74754b14ff968f74344cf49c97d46663b9a8d3e3d6",
+  "outputs": {
+    "top": "Metal4",
+    "bot": "Metal4"
   },
-  "directions": "M2 horizontal; M3 vertical; M1 device internals and local via pads only",
+  "custom_via_instances_replaced": {
+    "MIM_MINUS_M5_M3_access": 1,
+    "MIM_PLUS_TM1_M3_access": 1,
+    "clock_bus_M2_M3_access": 18,
+    "clock_gate_M1_M2_access": 6,
+    "power_M2_TM1": 3,
+    "power_M2_TM2": 3,
+    "power_tap_M1_M2": 6,
+    "signal_M1_M3_access": 3,
+    "top_prev_M1_M3_access": 3
+  },
+  "removed_unused_m2_to_m3_at_xy_um": [
+    [
+      41,
+      12.5
+    ],
+    [
+      41,
+      19
+    ]
+  ],
+  "devices_and_placement_preserved": [
+    [
+      "Ll",
+      "r0 *1 25690,2730"
+    ],
+    [
+      "Ll",
+      "r0 *1 26050,16130"
+    ],
+    [
+      "Ll",
+      "r0 *1 26160,9240"
+    ],
+    [
+      "cmim",
+      "r0 *1 530,690"
+    ]
+  ],
+  "metal4_gds_layer": 50,
   "ports": {
     "top": {
-      "layer": 30,
+      "layer": 50,
       "xy_um": [
         25.3,
         26.9
@@ -67,9 +56,9 @@
       "role": "output_top"
     },
     "bot": {
-      "layer": 30,
+      "layer": 50,
       "xy_um": [
-        24.0,
+        24,
         26.9
       ],
       "role": "output_top"
@@ -78,7 +67,7 @@
       "layer": 10,
       "xy_um": [
         40.9,
-        19.0
+        19
       ],
       "role": "input_right"
     },
@@ -139,483 +128,57 @@
       "role": "supply_top"
     }
   },
-  "routes": [
-    {
-      "metal": 126,
-      "width_um": 1.64,
-      "points_um": [
-        [
-          22.5,
-          20.5
-        ],
-        [
-          25.3,
-          20.5
-        ]
-      ]
-    },
-    {
-      "metal": 67,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          24.0,
-          9.85
-        ],
-        [
-          24.8,
-          9.85
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          25.3,
-          20.5
-        ],
-        [
-          25.3,
-          16.74
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          25.3,
-          16.74
-        ],
-        [
-          25.86,
-          16.74
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          24.8,
-          9.85
-        ],
-        [
-          25.97,
-          9.85
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          24.8,
-          9.85
-        ],
-        [
-          24.8,
-          3.34
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          24.8,
-          3.34
-        ],
-        [
-          25.5,
-          3.34
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          25.3,
-          20.5
-        ],
-        [
-          25.3,
-          27.0
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          24.0,
-          9.85
-        ],
-        [
-          24.8,
-          9.85
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          24.0,
-          9.85
-        ],
-        [
-          24.0,
-          27.0
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.94,
-          3.22
-        ],
-        [
-          28.515,
-          3.22
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          27.3,
-          16.62
-        ],
-        [
-          28.515,
-          16.62
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          28.515,
-          3.22
-        ],
-        [
-          28.515,
-          19.0
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          28.515,
-          19.0
-        ],
-        [
-          41.0,
-          19.0
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          27.41,
-          9.73
-        ],
-        [
-          27.41,
-          12.5
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          27.41,
-          12.5
-        ],
-        [
-          41.0,
-          12.5
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.69,
-          9.19
-        ],
-        [
-          29.1,
-          9.19
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.58,
-          16.08
-        ],
-        [
-          29.1,
-          16.08
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          29.1,
-          9.19
-        ],
-        [
-          29.1,
-          16.08
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          29.1,
-          16.08
-        ],
-        [
-          41.0,
-          16.08
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.69,
-          10.205
-        ],
-        [
-          31,
-          10.205
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.58,
-          17.095
-        ],
-        [
-          31,
-          17.095
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          31,
-          10.205
-        ],
-        [
-          31,
-          17.095
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          31,
-          17.095
-        ],
-        [
-          41.0,
-          17.095
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.22,
-          2.68
-        ],
-        [
-          41.0,
-          2.68
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.22,
-          3.695
-        ],
-        [
-          41.0,
-          3.695
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.235,
-          4.805
-        ],
-        [
-          36,
-          4.805
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.705,
-          11.315
-        ],
-        [
-          36,
-          11.315
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.595,
-          18.205
-        ],
-        [
-          36,
-          18.205
-        ]
-      ]
-    },
-    {
-      "metal": 126,
-      "width_um": 1.64,
-      "points_um": [
-        [
-          36,
-          4.805
-        ],
-        [
-          36,
-          27
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.27,
-          1.645
-        ],
-        [
-          40,
-          1.645
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.74,
-          8.155
-        ],
-        [
-          40,
-          8.155
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          26.63,
-          15.045
-        ],
-        [
-          40,
-          15.045
-        ]
-      ]
-    },
-    {
-      "metal": 134,
-      "width_um": 2.0,
-      "points_um": [
-        [
-          40,
-          1.645
-        ],
-        [
-          40,
-          27
-        ]
-      ]
-    }
-  ],
-  "density": "Integrator handles global fill; nofill removed as explicitly requested."
+  "expected_connections": {
+    "top": [
+      "CAP0_PLUS",
+      "TG2_A",
+      "top"
+    ],
+    "bot": [
+      "CAP0_MINUS",
+      "TG0_A",
+      "TG1_A",
+      "bot"
+    ],
+    "top_prev": [
+      "TG0_B",
+      "TG2_B",
+      "top_prev"
+    ],
+    "bot_prev": [
+      "TG1_B",
+      "bot_prev"
+    ],
+    "vp2": [
+      "TG1_S",
+      "TG2_S",
+      "vp2"
+    ],
+    "vp2b": [
+      "TG1_Sn",
+      "TG2_Sn",
+      "vp2b"
+    ],
+    "vp1": [
+      "TG0_S",
+      "vp1"
+    ],
+    "vp1b": [
+      "TG0_Sn",
+      "vp1b"
+    ],
+    "gnd": [
+      "TG0_gnd",
+      "TG1_gnd",
+      "TG2_gnd",
+      "gnd"
+    ],
+    "vdd2x": [
+      "TG0_vdd",
+      "TG1_vdd",
+      "TG2_vdd",
+      "vdd2x"
+    ]
+  },
+  "verification": "LVS estricto en modo plano contra el esquema original. PASS, 0 errores y 0 advertencias."
 }

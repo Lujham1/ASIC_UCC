@@ -1,10 +1,117 @@
 {
-  "source_sha256": "fc17df0cc0083ec92d3dbea3fe43d5ea8d6a6abccf93bce4b2558a81cbcb7af2",
-  "layout": "ctat_div",
-  "no_fill_remaining": 0,
-  "removed_nofill_shapes": 18,
-  "device_geometry_and_placement_unchanged": true,
-  "connections": {
+  "cell": "ctat_div",
+  "source_sha256": "0b74c476a1ad462ecec372fabcf1752ca7fd59cec5247fbca49e1358f8e68b4c",
+  "output_sha256": "4f2907d3e3859db8bc2e5f80acbb609b631c85d273c9c66a823b9ef9b4bb1550",
+  "outputs": {
+    "vctat": "Metal4"
+  },
+  "custom_via_instances_replaced": {
+    "MIM_PLUS_TM1_M3_access": 2,
+    "MIM_ground_M5_TM2": 2,
+    "clock_bus_M2_M3_access": 19,
+    "clock_gate_M1_M2_access": 6,
+    "power_M2_TM1": 3,
+    "power_M2_TM2": 4,
+    "power_tap_M1_M2": 6,
+    "signal_M1_M3_access": 3,
+    "top_prev_M1_M3_access": 3
+  },
+  "removed_unused_m2_to_m3_at_xy_um": [
+    [
+      72.1,
+      28.5
+    ]
+  ],
+  "devices_and_placement_preserved": [
+    [
+      "Ll",
+      "r0 *1 65000,15000"
+    ],
+    [
+      "Ll",
+      "r0 *1 65000,24000"
+    ],
+    [
+      "Ll",
+      "r0 *1 65000,6000"
+    ],
+    [
+      "cmim",
+      "r0 *1 600,600"
+    ],
+    [
+      "cmim$1",
+      "r0 *1 36200,600"
+    ]
+  ],
+  "metal4_gds_layer": 50,
+  "ports": {
+    "vctat": {
+      "layer": 50,
+      "xy_um": [
+        67.8,
+        35.9
+      ],
+      "role": "output_top"
+    },
+    "vbe1": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        28.5
+      ],
+      "role": "input_right"
+    },
+    "vp2": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        23.95
+      ],
+      "role": "input_right"
+    },
+    "vp2b": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        24.965
+      ],
+      "role": "input_right"
+    },
+    "vp1": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        14.95
+      ],
+      "role": "input_right"
+    },
+    "vp1b": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        15.965
+      ],
+      "role": "input_right"
+    },
+    "vdd2x": {
+      "layer": 126,
+      "xy_um": [
+        73.5,
+        35.9
+      ],
+      "role": "supply_top"
+    },
+    "gnd": {
+      "layer": 134,
+      "xy_um": [
+        77.5,
+        35.9
+      ],
+      "role": "supply_top"
+    }
+  },
+  "expected_connections": {
     "vbe1": [
       "TG2_A",
       "vbe1"
@@ -54,606 +161,5 @@
       "vdd2x"
     ]
   },
-  "directions": "M2 horizontal; M3 vertical; M1 device internals and local via pads only",
-  "ports": {
-    "vctat": {
-      "layer": 30,
-      "xy_um": [
-        67.8,
-        35.9
-      ],
-      "role": "output_top"
-    },
-    "vbe1": {
-      "layer": 10,
-      "xy_um": [
-        72.0,
-        28.5
-      ],
-      "role": "input_right"
-    },
-    "vp2": {
-      "layer": 10,
-      "xy_um": [
-        72.0,
-        23.95
-      ],
-      "role": "input_right"
-    },
-    "vp2b": {
-      "layer": 10,
-      "xy_um": [
-        72.0,
-        24.965
-      ],
-      "role": "input_right"
-    },
-    "vp1": {
-      "layer": 10,
-      "xy_um": [
-        72.0,
-        14.95
-      ],
-      "role": "input_right"
-    },
-    "vp1b": {
-      "layer": 10,
-      "xy_um": [
-        72.0,
-        15.965
-      ],
-      "role": "input_right"
-    },
-    "vdd2x": {
-      "layer": 126,
-      "xy_um": [
-        73.5,
-        35.9
-      ],
-      "role": "supply_top"
-    },
-    "gnd": {
-      "layer": 134,
-      "xy_um": [
-        77.5,
-        35.9
-      ],
-      "role": "supply_top"
-    }
-  },
-  "routes": [
-    {
-      "metal": 126,
-      "width_um": 1.64,
-      "points_um": [
-        [
-          31,
-          32
-        ],
-        [
-          35.4,
-          32.0
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          35.4,
-          32.0
-        ],
-        [
-          67.8,
-          32.0
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          67.8,
-          32
-        ],
-        [
-          67.8,
-          24.49
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          66.25,
-          24.49
-        ],
-        [
-          67.8,
-          24.49
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          63,
-          32
-        ],
-        [
-          63,
-          15.61
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          63,
-          15.61
-        ],
-        [
-          64.81,
-          15.61
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          67.8,
-          32
-        ],
-        [
-          67.8,
-          36
-        ]
-      ]
-    },
-    {
-      "metal": 126,
-      "width_um": 1.64,
-      "points_um": [
-        [
-          60.8,
-          25
-        ],
-        [
-          64,
-          25
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          64,
-          25
-        ],
-        [
-          64,
-          21.8
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          64,
-          21.8
-        ],
-        [
-          68.8,
-          21.8
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          68.8,
-          21.8
-        ],
-        [
-          68.8,
-          6.49
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          66.25,
-          6.49
-        ],
-        [
-          68.8,
-          6.49
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          66.25,
-          15.49
-        ],
-        [
-          68.8,
-          15.49
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          64.81,
-          24.61
-        ],
-        [
-          64.81,
-          28.5
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          64.81,
-          28.5
-        ],
-        [
-          72.1,
-          28.5
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          64.81,
-          6.61
-        ],
-        [
-          64.81,
-          0
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          64.81,
-          0
-        ],
-        [
-          77.5,
-          0
-        ]
-      ]
-    },
-    {
-      "metal": 67,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          32.3,
-          0.2
-        ],
-        [
-          32.3,
-          -2.5
-        ]
-      ]
-    },
-    {
-      "metal": 67,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          61,
-          0.2
-        ],
-        [
-          61,
-          -2.5
-        ]
-      ]
-    },
-    {
-      "metal": 134,
-      "width_um": 2,
-      "points_um": [
-        [
-          32.3,
-          -2.5
-        ],
-        [
-          77.5,
-          -2.5
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.53,
-          5.95
-        ],
-        [
-          66.85,
-          5.95
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.53,
-          23.95
-        ],
-        [
-          66.85,
-          23.95
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          66.85,
-          5.95
-        ],
-        [
-          66.85,
-          23.95
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          66.85,
-          23.95
-        ],
-        [
-          72.1,
-          23.95
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.53,
-          6.965
-        ],
-        [
-          70.5,
-          6.965
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.53,
-          24.965
-        ],
-        [
-          70.5,
-          24.965
-        ]
-      ]
-    },
-    {
-      "metal": 30,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          70.5,
-          6.965
-        ],
-        [
-          70.5,
-          24.965
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          70.5,
-          24.965
-        ],
-        [
-          72.1,
-          24.965
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.53,
-          14.95
-        ],
-        [
-          72.1,
-          14.95
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.53,
-          15.965
-        ],
-        [
-          72.1,
-          15.965
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.545,
-          8.075
-        ],
-        [
-          73.5,
-          8.075
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.545,
-          17.075
-        ],
-        [
-          73.5,
-          17.075
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.545,
-          26.075
-        ],
-        [
-          73.5,
-          26.075
-        ]
-      ]
-    },
-    {
-      "metal": 126,
-      "width_um": 1.64,
-      "points_um": [
-        [
-          73.5,
-          8.075
-        ],
-        [
-          73.5,
-          36
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.58,
-          4.915
-        ],
-        [
-          77.5,
-          4.915
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.58,
-          13.915
-        ],
-        [
-          77.5,
-          13.915
-        ]
-      ]
-    },
-    {
-      "metal": 10,
-      "width_um": 0.2,
-      "points_um": [
-        [
-          65.58,
-          22.915
-        ],
-        [
-          77.5,
-          22.915
-        ]
-      ]
-    },
-    {
-      "metal": 134,
-      "width_um": 2.0,
-      "points_um": [
-        [
-          77.5,
-          -2.5
-        ],
-        [
-          77.5,
-          36
-        ]
-      ]
-    }
-  ],
-  "density": "Integrator handles global fill; nofill removed as explicitly requested."
+  "verification": "LVS estricto en modo plano contra el esquema original. PASS, 0 errores y 0 advertencias."
 }
