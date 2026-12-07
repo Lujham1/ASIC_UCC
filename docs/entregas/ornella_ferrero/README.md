@@ -6,7 +6,7 @@ Se entregan las dos celdas asignadas, usando la TG `Ll` existente, con bancos de
 
 ## Revisión del 07/12/2026
 
-Las salidas `vctat`, `top` y `bot` quedaron en Metal4 con sus pines y etiquetas en esa capa. El ruteo usa `via_stack` de SG13_dev y se retiraron tres transiciones sobrantes en los extremos de las entradas. Se conservaron la geometría y la posición de los dispositivos.
+Las salidas `vctat`, `top` y `bot` quedaron en Metal4 con sus pines y etiquetas en esa capa. El ruteo usa `via_stack` de SG13_dev y se retiraron tres transiciones sobrantes en los extremos de las entradas. Para compactar CTAT, se desplazó `Ca2` 1,2 µm hacia las llaves. El tramo horizontal de `vctat` se acortó de 32,4 a 31,2 µm y el ancho total de la celda pasó de 78,5 a 77,3 µm. Se conservaron los pines, las dimensiones de los dispositivos y la posición de las llaves y de `Ca1`.
 
 En estos GDS pasan el LVS estricto y el DRC de geometría y antena. El DRC se completó en modo plano con el PDK fijado, tras un cierre de KLayout en modo jerárquico. El DRC completo conserva las mismas reglas de densidad pendientes. Los informes vigentes y los SHA-256 están en `reportes/`.
 
@@ -15,7 +15,7 @@ En estos GDS pasan el LVS estricto y el DRC de geometría y antena. El DRC se co
 - [`ctat_div.gds`](../../../Enfoque_A/klayout/ctat_div.gds): tres TG, Ca2 de aproximadamente 1.6 pF y Ca1 de aproximadamente 1.0 pF.
 - [`ptat_stage.gds`](../../../Enfoque_A/klayout/ptat_stage.gds): tres TG y Cb de aproximadamente 0.8 pF; una celda reutilizable en las tres instancias del bandgap.
 - [`tb_ctat_ornella_listo.sch`](../../../Enfoque_A/xschem/tb/tb_ctat_ornella_listo.sch) y [`tb_ptat_ornella_listo.sch`](../../../Enfoque_A/xschem/tb/tb_ptat_ornella_listo.sch): bancos completos para ngspice.
-- `capturas/`: curvas y mediciones de las simulaciones de esquema, más capturas históricas de DRC/LVS de la entrega del 05/12.
+- `capturas/`: curvas y mediciones de las simulaciones de esquema, y capturas vigentes de los resultados DRC/LVS de ambos GDS.
 - `reportes/`: registros completos de DRC/LVS y conectividad. Los `.txt` son copias de los registros generados, con finales LF y espacios finales normalizados, para no incluir salidas `.log` ignoradas por el repositorio.
 - `mediciones.csv` y `mediciones.json`: valores leídos directamente de las mediciones escalares de los RAW de las ejecuciones de Ornella.
 
@@ -84,9 +84,9 @@ En el contenedor, cargar `SOURCEME`, entrar a `Enfoque_A/xschem` y abrir uno de 
 - Se conservaron los MOS LV y contactos indicados por Lauti; las pruebas no constituyen una certificación de fiabilidad eléctrica.
 - Estas son pruebas del esquema con entradas impuestas: no prueban coeficiente térmico CTAT/PTAT ni incluyen los parásitos de interconexión del layout. No se afirma PEX ni validación integrada completa del bandgap/chip.
 
-## Capturas históricas del 05/12
+## Capturas de DRC y LVS de la revisión vigente
 
-Las cuatro capturas siguientes corresponden a la versión previa. Para verificar los GDS del 07/12, consultar los informes actualizados en `reportes/`.
+Estas capturas se generaron en KLayout a partir de las bases de resultados de los GDS vigentes. Las capturas DRC corresponden a geometría y antena. El DRC completo y sus observaciones de densidad se conservan en `reportes/`.
 
 ![CTAT DRC geometría y antena](capturas/ctat_div_DRC_geometria_antena.png)
 ![CTAT LVS](capturas/ctat_div_LVS.png)

@@ -1,7 +1,7 @@
 {
   "cell": "ctat_div",
-  "source_sha256": "0b74c476a1ad462ecec372fabcf1752ca7fd59cec5247fbca49e1358f8e68b4c",
-  "output_sha256": "4f2907d3e3859db8bc2e5f80acbb609b631c85d273c9c66a823b9ef9b4bb1550",
+  "source_sha256": "4f2907d3e3859db8bc2e5f80acbb609b631c85d273c9c66a823b9ef9b4bb1550",
+  "output_sha256": "7c1f1609fe0ee8e58895dcbe1613f9524f7b4fa349f7ee33db21cab1df3e5666",
   "outputs": {
     "vctat": "Metal4"
   },
@@ -20,28 +20,6 @@
     [
       72.1,
       28.5
-    ]
-  ],
-  "devices_and_placement_preserved": [
-    [
-      "Ll",
-      "r0 *1 65000,15000"
-    ],
-    [
-      "Ll",
-      "r0 *1 65000,24000"
-    ],
-    [
-      "Ll",
-      "r0 *1 65000,6000"
-    ],
-    [
-      "cmim",
-      "r0 *1 600,600"
-    ],
-    [
-      "cmim$1",
-      "r0 *1 36200,600"
     ]
   ],
   "metal4_gds_layer": 50,
@@ -161,5 +139,38 @@
       "vdd2x"
     ]
   },
-  "verification": "LVS estricto en modo plano contra el esquema original. PASS, 0 errores y 0 advertencias."
+  "verification": "LVS estricto en modo plano contra el esquema original. PASS, 0 errores y 0 advertencias.",
+  "device_geometry_preserved": true,
+  "devices_after_compaction": [
+    [
+      "Ll",
+      "r0 *1 65000,15000"
+    ],
+    [
+      "Ll",
+      "r0 *1 65000,24000"
+    ],
+    [
+      "Ll",
+      "r0 *1 65000,6000"
+    ],
+    [
+      "cmim",
+      "r0 *1 1800,600"
+    ],
+    [
+      "cmim$1",
+      "r0 *1 36200,600"
+    ]
+  ],
+  "compaction": {
+    "source_sha256": "4f2907d3e3859db8bc2e5f80acbb609b631c85d273c9c66a823b9ef9b4bb1550",
+    "output_sha256": "7c1f1609fe0ee8e58895dcbe1613f9524f7b4fa349f7ee33db21cab1df3e5666",
+    "ca2_shift_right_um": 1.2,
+    "vctat_m2_segment_before_um": 32.4,
+    "vctat_m2_segment_after_um": 31.2,
+    "cell_width_before_um": 78.5,
+    "cell_width_after_um": 77.3,
+    "inputs_outputs_unchanged": true
+  }
 }
