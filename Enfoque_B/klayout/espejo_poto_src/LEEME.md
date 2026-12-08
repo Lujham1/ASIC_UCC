@@ -12,25 +12,34 @@ Celda `espejo_poto` del Enfoque B: espejo NMOS 2:1 para la corriente del potenci
 | Esquema | Layout | W/L |
 | --- | --- | --- |
 | `M_in` | NMOS de dos dedos de 2,55 µm (`ng=2`), con el drenador central conectado a `ipoto_in` | 5,1 / 1,2 µm |
-| `M_out` | NMOS de un dedo, a la derecha de `M_in` | 2,55 / 1,2 µm |
-| `M_pmos` | PMOS de un dedo, arriba, en su pozo N con `ntap` | 2 / 1 µm |
+| `M_out` | NMOS de un dedo, a la derecha de `M_in`, con la columna de fuente compartida | 2,55 / 1,2 µm |
+| `M_pmos` | PMOS de un dedo, arriba de `M_out` | 2 / 1 µm |
 
-`M_in` usa el mismo ancho de dedo que `M_out`, así que la relación 2:1 sale de dos unidades iguales contra una. Contactos de cuerpo: un `ptap` debajo de los NMOS y un `ntap` junto al PMOS.
+`M_in` usa el mismo ancho de dedo que `M_out`, así que la relación 2:1 sale de dos unidades iguales contra una. Las tres compuertas NMOS se unen con una barra de poly arriba de los transistores. El contacto de esa barra está sobre la columna de drenador de `M_in`. El drenador de `M_out` sube por Metal1 hasta el drenador del PMOS, y la compuerta del PMOS se toma justo debajo de él.
+
+## Alimentación y contactos de cuerpo
+
+Los contactos de cuerpo son rieles hechos con `via_stack` de Activ a Metal1 de dos filas:
+
+- `gnd` abajo, en pSD: contacto de sustrato de los NMOS.
+- `vdd` arriba, en NWell: contacto del pozo. El pozo es uno solo y cubre el PMOS y el riel.
+
+El Metal1 de cada riel mide 0,5 µm de alto y va de borde a borde de la celda, para unirse con el de la celda vecina. Los pines `vdd` y `gnd` están sobre esos rieles.
 
 ## Interfaz
 
-Contorno: 8,27 × 12,83 µm (x de −3,90 a 4,37; y de −2,03 a 10,80).
+Contorno (`prBoundary`): 6,20 × 8,58 µm (x de −0,60 a 5,60; y de −1,24 a 7,34). La versión anterior medía 8,27 × 12,83 µm.
 
-Las conexiones internas usan Metal1 y Metal2. Los cuatro pines están en Metal3 para que el TOP llegue desde Metal4 o Metal5. La celda no usa capas por encima de Metal3.
+Las conexiones internas usan Metal1 para tramos locales y Metal2 solo en horizontal. Los pines de señal están en Metal3: la entrada a la izquierda y la salida a la derecha. La celda no usa capas por encima de Metal3.
 
-| Pin | Posición (µm) |
-| --- | --- |
-| `ipoto_in` | (−3,65; 6,10) |
-| `s_mpmos` | (2,53; 9,60) |
-| `vdd` | (0,00; 10,55) |
-| `gnd` | (0,95; −0,85) |
+| Pin | Capa | Posición (µm) |
+| --- | --- | --- |
+| `ipoto_in` (entrada) | Metal3 | (−0,30; 2,88) |
+| `s_mpmos` (salida) | Metal3 | (5,30; 3,00) |
+| `vdd` | Metal1, riel superior | y = 6,78 (de 6,53 a 7,03) |
+| `gnd` | Metal1, riel inferior | y = −0,82 (de −1,07 a −0,57) |
 
-En el TOP actual, el pin `vdd` va a `vvdd`. La ubicación de los pines y los rieles es provisional hasta definir el power grid y la altura de celda.
+En el TOP actual, el pin `vdd` va a `vvdd`. El alto de celda y el ancho del riel son provisionales hasta que Lautaro defina el paso del power grid.
 
 ## Verificación
 
@@ -46,5 +55,5 @@ No se verificó la densidad, que según Lautaro se resuelve a nivel TOP.
 ## Pendiente
 
 - Dummies: a definir a nivel TOP según las celdas vecinas.
-- Pines y rieles definitivos, cuando estén el paso del power grid y la altura de celda.
-- Alternativa de centroide común: [`propuesta_aba.md`](propuesta_aba.md).
+- Alto de celda, ancho del riel y largo del riel, según el power grid.
+- Alternativa de centroide común: [`propuesta_aba.md`](propuesta_aba.md) (corresponde a la versión anterior).

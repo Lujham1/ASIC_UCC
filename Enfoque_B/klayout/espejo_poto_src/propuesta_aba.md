@@ -2,6 +2,8 @@
 
 Alternativa de centroide común para el espejo 2:1. No es el layout entregado (ver [`LEEME.md`](LEEME.md)). Queda como opción si hace falta mejorar el apareamiento entre `M_in` y `M_out`.
 
+> Esta propuesta corresponde a la versión anterior de la celda (contactos `ptap1`/`ntap1`, pines `vdd`/`gnd` en Metal3 y ruteo en Metal2 con tramos verticales). Falta adaptarla al layout actual.
+
 ![Propuesta A–B–A](propuesta_aba.png)
 
 ## Colocación

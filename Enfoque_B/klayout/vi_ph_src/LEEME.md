@@ -11,33 +11,42 @@ Celda `vi_ph` del Enfoque B: convertidor de tensión a corriente para la entrada
 
 | Esquema | Layout | W/L |
 | --- | --- | --- |
-| `MTR1` | PMOS arriba, con gate y drenador unidos a `s_mtr1`; pozo N con `ntap` | 1 / 0,34 µm |
+| `MTR1` | PMOS arriba, con gate y drenador unidos a `s_mtr1` | 1 / 0,34 µm |
 | `MTR2` | NMOS vertical (rotado 90°, L en vertical), gate a `vin_ph` por la izquierda | 1 / 10 µm |
 | `MTR3` | NMOS vertical (sin rotar, W en vertical), gate a `vdd` por arriba | 10 / 0,34 µm |
 
-`MTR2` y `MTR3` están verticales y uno al lado del otro, como pidió Lautaro. El nodo `n_tr` (fuente de `MTR2` y drenador de `MTR3`) se une en la región activa, sin metal. La difusión pasa por debajo del extremo del gate de `MTR2` y baja desde la columna de drenador de `MTR3`, a 0,07 µm de ambos extremos de poly. El `ptap` está a la derecha de `MTR3`.
+`MTR2` y `MTR3` están verticales y uno al lado del otro. El nodo `n_tr` (fuente de `MTR2` y drenador de `MTR3`) se une en la región activa, sin metal. La compuerta de `MTR1` se toma debajo del PMOS y se une a su drenador con Metal1.
+
+## Alimentación y contactos de cuerpo
+
+Los contactos de cuerpo son rieles hechos con `via_stack` de Activ a Metal1 de dos filas:
+
+- `gnd` abajo, en pSD: contacto de sustrato de los NMOS.
+- `vdd` arriba, en NWell: contacto del pozo. El pozo es uno solo y cubre `MTR1` y el riel.
+
+El Metal1 de cada riel mide 0,5 µm de alto y va de borde a borde de la celda. Los pines `vdd` y `gnd` están sobre esos rieles.
 
 ## Interfaz
 
-Contorno: 4,51 × 13,55 µm (x de −2,30 a 2,21; y de −0,90 a 12,65). La versión anterior medía 18,50 × 15,50 µm.
+Contorno (`prBoundary`): 4,00 × 15,63 µm (x de −2,35 a 1,65; y de −2,14 a 13,49). La versión anterior medía 4,51 × 13,55 µm. Es más alta porque ahora lleva los dos rieles.
 
-Las conexiones internas usan Metal1 a Metal3. Los cuatro pines están en Metal3. La celda no usa capas por encima de Metal3.
+Las conexiones internas usan Metal1 para tramos locales y Metal2 solo en horizontal. Los pines de señal están en Metal3: la entrada a la izquierda y la salida a la derecha. La celda no usa capas por encima de Metal3.
 
-| Pin | Posición (µm) |
-| --- | --- |
-| `vin_ph` | (−2,05; 4,50) |
-| `s_mtr1` | (−1,35; 10,40) |
-| `vdd` | (0,51; 11,50) |
-| `gnd` | (1,79; 4,99) |
+| Pin | Capa | Posición (µm) |
+| --- | --- | --- |
+| `vin_ph` (entrada) | Metal3 | (−2,05; 4,50) |
+| `s_mtr1` (salida) | Metal3 | (1,35; 9,70) |
+| `vdd` | Metal1, riel superior | y = 12,93 (de 12,68 a 13,18) |
+| `gnd` | Metal1, riel inferior | y = −1,72 (de −1,97 a −1,47) |
 
-En el TOP actual, el pin `vdd` va a `vvdd`. La ubicación de los pines es provisional hasta definir el power grid y la altura de celda.
+En el TOP actual, el pin `vdd` va a `vvdd`. El alto de celda y el ancho del riel son provisionales hasta que Lautaro defina el paso del power grid.
 
 ## Verificación
 
 Se corrió con los scripts del PDK fijado, contra la netlist exportada de Xschem:
 
 - LVS (`run_lvs.py --disable_tap_extraction`): `Comparison mode: PASS (netlists match)`. La netlist extraída tiene `n_tr` como nodo propio entre `MTR2` y `MTR3`, con los W y L del esquema.
-- DRC (`run_drc.py --antenna --no_density`, modo `deep`): sin violaciones.
+- DRC (`run_drc.py --antenna --no_density`, modo `flat`): sin violaciones. En modo `deep`, el DRC de esta celda termina con error de KLayout (código 11) antes de dar resultado.
 
 Capturas de los navegadores de KLayout con el final de cada registro: [`DRC_vi_ph.png`](DRC_vi_ph.png) · [`LVS_vi_ph.png`](LVS_vi_ph.png).
 
@@ -45,5 +54,5 @@ No se verificó la densidad, que se resuelve a nivel TOP.
 
 ## Pendiente
 
-- Pines definitivos, cuando estén el paso del power grid y la altura de celda.
+- Alto de celda, ancho del riel y largo del riel, según el power grid.
 - Confirmar si el offset de 0,625 V de la entrada lo aporta el circuito externo.
