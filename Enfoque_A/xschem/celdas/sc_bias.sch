@@ -61,12 +61,12 @@ m=1
 model=sg13_lv_nmos
 spiceprefix=X
 }
-N 340 50 420 50 {lab=gnd}
-C {lab_pin.sym} 420 50 2 0 {name=l27 sig_type=std_logic lab=gnd}
+N 340 50 420 50 {lab=n_bot}
+C {lab_pin.sym} 420 50 2 0 {name=l27 sig_type=std_logic lab=n_bot}
 N 300 80 260 80 {lab=vp1}
 C {lab_pin.sym} 260 80 0 0 {name=l28 sig_type=std_logic lab=vp1}
-N 340 110 420 110 {lab=n_bot}
-C {lab_pin.sym} 420 110 2 0 {name=l29 sig_type=std_logic lab=n_bot}
+N 340 110 420 110 {lab=gnd}
+C {lab_pin.sym} 420 110 2 0 {name=l29 sig_type=std_logic lab=gnd}
 N 340 80 420 80 {lab=gnd}
 C {lab_pin.sym} 420 80 2 0 {name=l30 sig_type=std_logic lab=gnd}
 C {sg13g2_pr/cap_cmim.sym} 640 -60 0 0 {name=Cf
