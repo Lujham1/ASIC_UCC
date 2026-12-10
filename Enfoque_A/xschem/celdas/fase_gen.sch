@@ -36,12 +36,12 @@ m=1
 model=sg13_lv_nmos
 spiceprefix=X
 }
-N -140 10 -60 10 {lab=gnd}
-C {lab_pin.sym} -60 10 2 0 {name=l11 sig_type=std_logic lab=gnd}
+N -140 10 -60 10 {lab=vp1b}
+C {lab_pin.sym} -60 10 2 0 {name=l11 sig_type=std_logic lab=vp1b}
 N -180 40 -220 40 {lab=vp1}
 C {lab_pin.sym} -220 40 0 0 {name=l12 sig_type=std_logic lab=vp1}
-N -140 70 -60 70 {lab=vp1b}
-C {lab_pin.sym} -60 70 2 0 {name=l13 sig_type=std_logic lab=vp1b}
+N -140 70 -60 70 {lab=gnd}
+C {lab_pin.sym} -60 70 2 0 {name=l13 sig_type=std_logic lab=gnd}
 N -140 40 -60 40 {lab=gnd}
 C {lab_pin.sym} -60 40 2 0 {name=l14 sig_type=std_logic lab=gnd}
 C {sg13g2_pr/sg13_lv_pmos.sym} 200 -120 0 0 {name=M16
@@ -68,11 +68,11 @@ m=1
 model=sg13_lv_nmos
 spiceprefix=X
 }
-N 220 10 300 10 {lab=gnd}
-C {lab_pin.sym} 300 10 2 0 {name=l19 sig_type=std_logic lab=gnd}
+N 220 10 300 10 {lab=vp2b}
+C {lab_pin.sym} 300 10 2 0 {name=l19 sig_type=std_logic lab=vp2b}
 N 180 40 140 40 {lab=vp2}
 C {lab_pin.sym} 140 40 0 0 {name=l20 sig_type=std_logic lab=vp2}
-N 220 70 300 70 {lab=vp2b}
-C {lab_pin.sym} 300 70 2 0 {name=l21 sig_type=std_logic lab=vp2b}
+N 220 70 300 70 {lab=gnd}
+C {lab_pin.sym} 300 70 2 0 {name=l21 sig_type=std_logic lab=gnd}
 N 220 40 300 40 {lab=gnd}
 C {lab_pin.sym} 300 40 2 0 {name=l22 sig_type=std_logic lab=gnd}
