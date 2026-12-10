@@ -1,0 +1,994 @@
+{
+  "top": "pwr_sw",
+  "dbu_um": 0.001,
+  "grid_um": 0.005,
+  "boundary_um": [
+    0,
+    -0.6,
+    37.86,
+    49.56
+  ],
+  "area_um2": 1899.0576,
+  "devices_and_connections": [
+    {
+      "name": "MPi",
+      "pcell": "pmos",
+      "parameters": {
+        "Display": "Selected",
+        "Lmin": "0.13u",
+        "Wmin": "0.15u",
+        "cdf_version": "8",
+        "guardRingDistance": "1u",
+        "guardRingType": "none",
+        "l": ".13u",
+        "m": "1",
+        "model": "sg13_lv_pmos",
+        "ng": 1,
+        "trise": "",
+        "w": "1u",
+        "ws": "1u"
+      },
+      "origin_um": [
+        1.0,
+        8.0
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.69,7.69;2.12,9.31)"
+    },
+    {
+      "name": "MNi",
+      "pcell": "nmos",
+      "parameters": {
+        "Display": "Selected",
+        "Lmin": "0.13u",
+        "Wmin": "0.15u",
+        "cdf_version": "8",
+        "guardRingDistance": "1u",
+        "guardRingType": "none",
+        "l": "4u",
+        "m": "1",
+        "model": "sg13_lv_nmos",
+        "ng": 1,
+        "trise": "",
+        "w": ".3u",
+        "ws": ".3u"
+      },
+      "origin_um": [
+        0.7,
+        3.0
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.7,2.82;5.38,3.48)"
+    },
+    {
+      "name": "Msw",
+      "pcell": "pmos",
+      "parameters": {
+        "Display": "Selected",
+        "Lmin": "0.13u",
+        "Wmin": "0.15u",
+        "cdf_version": "8",
+        "guardRingDistance": "1u",
+        "guardRingType": "none",
+        "l": ".13u",
+        "m": "1",
+        "model": "sg13_lv_pmos",
+        "ng": 8,
+        "trise": "",
+        "w": "40u",
+        "ws": "5u"
+      },
+      "origin_um": [
+        6.0,
+        4.0
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(5.69,3.69;10.69,9.31)"
+    },
+    {
+      "name": "MNpd",
+      "pcell": "nmos",
+      "parameters": {
+        "Display": "Selected",
+        "Lmin": "0.13u",
+        "Wmin": "0.15u",
+        "cdf_version": "8",
+        "guardRingDistance": "1u",
+        "guardRingType": "none",
+        "l": "1u",
+        "m": "1",
+        "model": "sg13_lv_nmos",
+        "ng": 1,
+        "trise": "",
+        "w": "1u",
+        "ws": "1u"
+      },
+      "origin_um": [
+        12.0,
+        2.3
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(12,2.12;13.68,3.48)"
+    },
+    {
+      "name": "Cslew",
+      "pcell": "cmim",
+      "parameters": {
+        "C": "2.001p",
+        "Calculate": "C",
+        "Cmax": "8p",
+        "Cspec": "1.5m",
+        "Display": "Selected",
+        "Lmin": "1.14u",
+        "Wmin": "1.14u",
+        "cdf_version": "8",
+        "guardRingDistance": "1u",
+        "guardRingType": "none",
+        "ic": "",
+        "l": "36.46u",
+        "m": "1",
+        "model": "cap_cmim",
+        "trise": "",
+        "w": "36.46u"
+      },
+      "origin_um": [
+        0.7,
+        12.4
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.1,11.8;37.76,49.46)"
+    },
+    {
+      "name": "body_pmos_vdd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Activ",
+        "cdf_version": "8",
+        "t_layer": "TopMetal2",
+        "vn_columns": 13,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 2,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        8.19,
+        9.65
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(5.585,8.6;10.795,10.7)"
+    },
+    {
+      "name": "body_MNi_gnd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Activ",
+        "cdf_version": "8",
+        "t_layer": "Metal1",
+        "vn_columns": 14,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        3.04,
+        2.35
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.68,2.2;5.4,2.5)"
+    },
+    {
+      "name": "body_MNpd_gnd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Activ",
+        "cdf_version": "8",
+        "t_layer": "Metal1",
+        "vn_columns": 3,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        12.15,
+        0.5
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(11.66,0.35;12.64,0.65)"
+    },
+    {
+      "name": "gate_Msw",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "GatPoly",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        10.95,
+        3.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(10.8,3.63;11.1,3.93)"
+    },
+    {
+      "name": "gate_MPi",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "GatPoly",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        2.3,
+        7.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(2.15,7.63;2.45,7.93)"
+    },
+    {
+      "name": "gate_MNi",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "GatPoly",
+        "cdf_version": "8",
+        "t_layer": "Metal3",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        3.04,
+        2.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(2.89,2.63;3.19,2.93)"
+    },
+    {
+      "name": "en_upper",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal2",
+        "cdf_version": "8",
+        "t_layer": "Metal3",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        3.04,
+        7.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(2.895,7.68;3.185,7.88)"
+    },
+    {
+      "name": "en_port",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal3",
+        "cdf_version": "8",
+        "t_layer": "Metal4",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        3.04,
+        1.55
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(2.895,1.45;3.185,1.65)"
+    },
+    {
+      "name": "driver_p_drain",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        1.66,
+        3.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(1.515,3.675;1.805,3.885)"
+    },
+    {
+      "name": "driver_n_drain",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        5.23,
+        3.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(5.085,3.675;5.375,3.885)"
+    },
+    {
+      "name": "gate_MNpd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "GatPoly",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        12.84,
+        3.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(12.69,3.63;12.99,3.93)"
+    },
+    {
+      "name": "Msw_drain_1",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 3,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        6.66,
+        2.7
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(6.555,2.145;6.765,3.255)"
+    },
+    {
+      "name": "Msw_drain_3",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 3,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        7.680000000000001,
+        2.7
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(7.575,2.145;7.785,3.255)"
+    },
+    {
+      "name": "Msw_drain_5",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 3,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        8.7,
+        2.7
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(8.595,2.145;8.805,3.255)"
+    },
+    {
+      "name": "Msw_drain_7",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 3,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        9.72,
+        2.7
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(9.615,2.145;9.825,3.255)"
+    },
+    {
+      "name": "driver_vdd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        1.15,
+        9.65
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(1.005,9.545;1.295,9.755)"
+    },
+    {
+      "name": "power_grid_vvdd_drain",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Activ",
+        "cdf_version": "8",
+        "t_layer": "TopMetal2",
+        "vn_columns": 3,
+        "vn_rows": 2,
+        "vt1_columns": 1,
+        "vt1_rows": 2,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        14.06,
+        2.8
+      ],
+      "rotation_deg": 90,
+      "bbox_um": "(13.01,1.8;15.11,3.8)"
+    },
+    {
+      "name": "driver_gnd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        0.85,
+        0.5
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.705,0.395;0.995,0.605)"
+    },
+    {
+      "name": "pulldown_gnd",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        12.15,
+        0.5
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(12.005,0.395;12.295,0.605)"
+    },
+    {
+      "name": "g_cap_lower",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal2",
+        "cdf_version": "8",
+        "t_layer": "Metal3",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        1.9,
+        3.78
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(1.755,3.68;2.045,3.88)"
+    },
+    {
+      "name": "g_cap_upper",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal3",
+        "cdf_version": "8",
+        "t_layer": "TopMetal1",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        1.9,
+        11.28
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(1.08,10.46;2.72,12.1)"
+    },
+    {
+      "name": "gnd_cap_access",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal5",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        0.3,
+        12.0
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.155,11.895;0.445,12.105)"
+    },
+    {
+      "name": "gnd_cap_return",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Metal1",
+        "cdf_version": "8",
+        "t_layer": "Metal2",
+        "vn_columns": 1,
+        "vn_rows": 1,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        0.3,
+        0.5
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(0.155,0.395;0.445,0.605)"
+    },
+    {
+      "name": "power_grid_gnd_substrate",
+      "pcell": "via_stack",
+      "parameters": {
+        "b_layer": "Activ",
+        "cdf_version": "8",
+        "t_layer": "TopMetal2",
+        "vn_columns": 2,
+        "vn_rows": 2,
+        "vt1_columns": 1,
+        "vt1_rows": 1,
+        "vt2_columns": 1,
+        "vt2_rows": 1
+      },
+      "origin_um": [
+        3.04,
+        0.5
+      ],
+      "rotation_deg": 0,
+      "bbox_um": "(2.04,-0.5;4.04,1.5)"
+    }
+  ],
+  "routes": [
+    {
+      "layer": 10,
+      "net": "en",
+      "from_um": [
+        2.3,
+        7.78
+      ],
+      "to_um": [
+        3.04,
+        7.78
+      ],
+      "width_um": 0.24
+    },
+    {
+      "layer": 30,
+      "net": "en",
+      "from_um": [
+        3.04,
+        1.55
+      ],
+      "to_um": [
+        3.04,
+        7.78
+      ],
+      "width_um": 0.26
+    },
+    {
+      "layer": 8,
+      "net": "g",
+      "from_um": [
+        1.66,
+        3.78
+      ],
+      "to_um": [
+        1.66,
+        8.5
+      ],
+      "width_um": 0.22
+    },
+    {
+      "layer": 8,
+      "net": "g",
+      "from_um": [
+        5.23,
+        3.15
+      ],
+      "to_um": [
+        5.23,
+        3.78
+      ],
+      "width_um": 0.22
+    },
+    {
+      "layer": 10,
+      "net": "g",
+      "from_um": [
+        1.66,
+        3.78
+      ],
+      "to_um": [
+        12.94,
+        3.78
+      ],
+      "width_um": 0.26
+    },
+    {
+      "layer": 8,
+      "net": "vdd",
+      "from_um": [
+        6.15,
+        6.5
+      ],
+      "to_um": [
+        6.15,
+        9.65
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vvdd",
+      "from_um": [
+        6.66,
+        2.7
+      ],
+      "to_um": [
+        6.66,
+        6.5
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vdd",
+      "from_um": [
+        7.17,
+        6.5
+      ],
+      "to_um": [
+        7.17,
+        9.65
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vvdd",
+      "from_um": [
+        7.680000000000001,
+        2.7
+      ],
+      "to_um": [
+        7.680000000000001,
+        6.5
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vdd",
+      "from_um": [
+        8.190000000000001,
+        6.5
+      ],
+      "to_um": [
+        8.190000000000001,
+        9.65
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vvdd",
+      "from_um": [
+        8.7,
+        2.7
+      ],
+      "to_um": [
+        8.7,
+        6.5
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vdd",
+      "from_um": [
+        9.21,
+        6.5
+      ],
+      "to_um": [
+        9.21,
+        9.65
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vvdd",
+      "from_um": [
+        9.72,
+        2.7
+      ],
+      "to_um": [
+        9.72,
+        6.5
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vdd",
+      "from_um": [
+        10.23,
+        6.5
+      ],
+      "to_um": [
+        10.23,
+        9.65
+      ],
+      "width_um": 0.28
+    },
+    {
+      "layer": 8,
+      "net": "vdd",
+      "from_um": [
+        1.15,
+        8.5
+      ],
+      "to_um": [
+        1.15,
+        9.65
+      ],
+      "width_um": 0.22
+    },
+    {
+      "layer": 10,
+      "net": "vdd",
+      "from_um": [
+        1.15,
+        9.65
+      ],
+      "to_um": [
+        10.23,
+        9.65
+      ],
+      "width_um": 1.1
+    },
+    {
+      "layer": 10,
+      "net": "vvdd",
+      "from_um": [
+        6.66,
+        2.7
+      ],
+      "to_um": [
+        14.06,
+        2.7
+      ],
+      "width_um": 1.4
+    },
+    {
+      "layer": 8,
+      "net": "gnd",
+      "from_um": [
+        0.85,
+        0.5
+      ],
+      "to_um": [
+        0.85,
+        3.15
+      ],
+      "width_um": 0.22
+    },
+    {
+      "layer": 8,
+      "net": "gnd",
+      "from_um": [
+        12.15,
+        0.5
+      ],
+      "to_um": [
+        12.15,
+        2.8
+      ],
+      "width_um": 0.24
+    },
+    {
+      "layer": 10,
+      "net": "gnd",
+      "from_um": [
+        0.35,
+        0.5
+      ],
+      "to_um": [
+        12.15,
+        0.5
+      ],
+      "width_um": 0.7
+    },
+    {
+      "layer": 30,
+      "net": "g",
+      "from_um": [
+        1.9,
+        3.78
+      ],
+      "to_um": [
+        1.9,
+        11.28
+      ],
+      "width_um": 0.26
+    },
+    {
+      "layer": 126,
+      "net": "g",
+      "from_um": [
+        1.9,
+        11.28
+      ],
+      "to_um": [
+        1.9,
+        12.36
+      ],
+      "width_um": 1.64
+    },
+    {
+      "layer": 8,
+      "net": "gnd",
+      "from_um": [
+        0.3,
+        0.5
+      ],
+      "to_um": [
+        0.3,
+        12.0
+      ],
+      "width_um": 0.34
+    }
+  ],
+  "ports": {
+    "vdd": {
+      "layer": "TopMetal2",
+      "rect_um": [
+        7.1899999999999995,
+        8.65,
+        9.19,
+        10.65
+      ]
+    },
+    "vvdd": {
+      "layer": "TopMetal2",
+      "rect_um": [
+        13.06,
+        1.7999999999999998,
+        15.06,
+        3.8
+      ]
+    },
+    "gnd": {
+      "layer": "TopMetal2",
+      "rect_um": [
+        2.04,
+        -0.5,
+        4.04,
+        1.5
+      ]
+    },
+    "en": {
+      "layer": "Metal4",
+      "rect_um": [
+        2.74,
+        1.35,
+        3.34,
+        1.75
+      ]
+    }
+  },
+  "manual_cut_count": 0,
+  "notes": [
+    "Four schematic MOS and one MIM capacitor; Msw has eight 5-um fingers.",
+    "Msw and MPi share a VDD NWell. Keep it isolated from VVDD-biased wells in integration.",
+    "VDD, VVDD and GND access from Activ to TopMetal2. VVDD access is on the MNpd drain with an M2 feed from Msw.",
+    "All MOS PCells have R0 orientation. EN is exposed in Metal4.",
+    "The MIM plate is contacted directly in Metal5 with no protruding Metal5 strap.",
+    "Power grid interface and current capability require verification with the integrated load."
+  ]
+}
