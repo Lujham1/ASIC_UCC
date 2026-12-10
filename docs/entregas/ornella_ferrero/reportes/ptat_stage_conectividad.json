@@ -1,0 +1,184 @@
+{
+  "cell": "ptat_stage",
+  "source_sha256": "739b7bdee872bfeecb4eecbe52d37d2e524963b3842e603a5b4db91ba19341b3",
+  "output_sha256": "0758b1107074e787a4ad6b74754b14ff968f74344cf49c97d46663b9a8d3e3d6",
+  "outputs": {
+    "top": "Metal4",
+    "bot": "Metal4"
+  },
+  "custom_via_instances_replaced": {
+    "MIM_MINUS_M5_M3_access": 1,
+    "MIM_PLUS_TM1_M3_access": 1,
+    "clock_bus_M2_M3_access": 18,
+    "clock_gate_M1_M2_access": 6,
+    "power_M2_TM1": 3,
+    "power_M2_TM2": 3,
+    "power_tap_M1_M2": 6,
+    "signal_M1_M3_access": 3,
+    "top_prev_M1_M3_access": 3
+  },
+  "removed_unused_m2_to_m3_at_xy_um": [
+    [
+      41,
+      12.5
+    ],
+    [
+      41,
+      19
+    ]
+  ],
+  "devices_and_placement_preserved": [
+    [
+      "Ll",
+      "r0 *1 25690,2730"
+    ],
+    [
+      "Ll",
+      "r0 *1 26050,16130"
+    ],
+    [
+      "Ll",
+      "r0 *1 26160,9240"
+    ],
+    [
+      "cmim",
+      "r0 *1 530,690"
+    ]
+  ],
+  "metal4_gds_layer": 50,
+  "ports": {
+    "top": {
+      "layer": 50,
+      "xy_um": [
+        25.3,
+        26.9
+      ],
+      "role": "output_top"
+    },
+    "bot": {
+      "layer": 50,
+      "xy_um": [
+        24,
+        26.9
+      ],
+      "role": "output_top"
+    },
+    "top_prev": {
+      "layer": 10,
+      "xy_um": [
+        40.9,
+        19
+      ],
+      "role": "input_right"
+    },
+    "bot_prev": {
+      "layer": 10,
+      "xy_um": [
+        40.9,
+        12.5
+      ],
+      "role": "input_right"
+    },
+    "vp2": {
+      "layer": 10,
+      "xy_um": [
+        40.9,
+        16.08
+      ],
+      "role": "input_right"
+    },
+    "vp2b": {
+      "layer": 10,
+      "xy_um": [
+        40.9,
+        17.095
+      ],
+      "role": "input_right"
+    },
+    "vp1": {
+      "layer": 10,
+      "xy_um": [
+        40.9,
+        2.68
+      ],
+      "role": "input_right"
+    },
+    "vp1b": {
+      "layer": 10,
+      "xy_um": [
+        40.9,
+        3.695
+      ],
+      "role": "input_right"
+    },
+    "vdd2x": {
+      "layer": 126,
+      "xy_um": [
+        36,
+        26.9
+      ],
+      "role": "supply_top"
+    },
+    "gnd": {
+      "layer": 134,
+      "xy_um": [
+        40,
+        26.9
+      ],
+      "role": "supply_top"
+    }
+  },
+  "expected_connections": {
+    "top": [
+      "CAP0_PLUS",
+      "TG2_A",
+      "top"
+    ],
+    "bot": [
+      "CAP0_MINUS",
+      "TG0_A",
+      "TG1_A",
+      "bot"
+    ],
+    "top_prev": [
+      "TG0_B",
+      "TG2_B",
+      "top_prev"
+    ],
+    "bot_prev": [
+      "TG1_B",
+      "bot_prev"
+    ],
+    "vp2": [
+      "TG1_S",
+      "TG2_S",
+      "vp2"
+    ],
+    "vp2b": [
+      "TG1_Sn",
+      "TG2_Sn",
+      "vp2b"
+    ],
+    "vp1": [
+      "TG0_S",
+      "vp1"
+    ],
+    "vp1b": [
+      "TG0_Sn",
+      "vp1b"
+    ],
+    "gnd": [
+      "TG0_gnd",
+      "TG1_gnd",
+      "TG2_gnd",
+      "gnd"
+    ],
+    "vdd2x": [
+      "TG0_vdd",
+      "TG1_vdd",
+      "TG2_vdd",
+      "vdd2x"
+    ]
+  },
+  "verification": "LVS estricto en modo plano contra el esquema original. PASS, 0 errores y 0 advertencias."
+}

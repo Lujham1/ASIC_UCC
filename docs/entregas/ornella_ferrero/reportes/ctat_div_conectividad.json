@@ -1,0 +1,176 @@
+{
+  "cell": "ctat_div",
+  "source_sha256": "4f2907d3e3859db8bc2e5f80acbb609b631c85d273c9c66a823b9ef9b4bb1550",
+  "output_sha256": "7c1f1609fe0ee8e58895dcbe1613f9524f7b4fa349f7ee33db21cab1df3e5666",
+  "outputs": {
+    "vctat": "Metal4"
+  },
+  "custom_via_instances_replaced": {
+    "MIM_PLUS_TM1_M3_access": 2,
+    "MIM_ground_M5_TM2": 2,
+    "clock_bus_M2_M3_access": 19,
+    "clock_gate_M1_M2_access": 6,
+    "power_M2_TM1": 3,
+    "power_M2_TM2": 4,
+    "power_tap_M1_M2": 6,
+    "signal_M1_M3_access": 3,
+    "top_prev_M1_M3_access": 3
+  },
+  "removed_unused_m2_to_m3_at_xy_um": [
+    [
+      72.1,
+      28.5
+    ]
+  ],
+  "metal4_gds_layer": 50,
+  "ports": {
+    "vctat": {
+      "layer": 50,
+      "xy_um": [
+        67.8,
+        35.9
+      ],
+      "role": "output_top"
+    },
+    "vbe1": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        28.5
+      ],
+      "role": "input_right"
+    },
+    "vp2": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        23.95
+      ],
+      "role": "input_right"
+    },
+    "vp2b": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        24.965
+      ],
+      "role": "input_right"
+    },
+    "vp1": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        14.95
+      ],
+      "role": "input_right"
+    },
+    "vp1b": {
+      "layer": 10,
+      "xy_um": [
+        72,
+        15.965
+      ],
+      "role": "input_right"
+    },
+    "vdd2x": {
+      "layer": 126,
+      "xy_um": [
+        73.5,
+        35.9
+      ],
+      "role": "supply_top"
+    },
+    "gnd": {
+      "layer": 134,
+      "xy_um": [
+        77.5,
+        35.9
+      ],
+      "role": "supply_top"
+    }
+  },
+  "expected_connections": {
+    "vbe1": [
+      "TG2_A",
+      "vbe1"
+    ],
+    "vctat": [
+      "CAP0_PLUS",
+      "TG1_A",
+      "TG2_B",
+      "vctat"
+    ],
+    "n4": [
+      "CAP1_PLUS",
+      "TG0_B",
+      "TG1_B"
+    ],
+    "gnd": [
+      "CAP0_MINUS",
+      "CAP1_MINUS",
+      "TG0_A",
+      "TG0_gnd",
+      "TG1_gnd",
+      "TG2_gnd",
+      "gnd"
+    ],
+    "vp2": [
+      "TG0_S",
+      "TG2_S",
+      "vp2"
+    ],
+    "vp2b": [
+      "TG0_Sn",
+      "TG2_Sn",
+      "vp2b"
+    ],
+    "vp1": [
+      "TG1_S",
+      "vp1"
+    ],
+    "vp1b": [
+      "TG1_Sn",
+      "vp1b"
+    ],
+    "vdd2x": [
+      "TG0_vdd",
+      "TG1_vdd",
+      "TG2_vdd",
+      "vdd2x"
+    ]
+  },
+  "verification": "LVS estricto en modo plano contra el esquema original. PASS, 0 errores y 0 advertencias.",
+  "device_geometry_preserved": true,
+  "devices_after_compaction": [
+    [
+      "Ll",
+      "r0 *1 65000,15000"
+    ],
+    [
+      "Ll",
+      "r0 *1 65000,24000"
+    ],
+    [
+      "Ll",
+      "r0 *1 65000,6000"
+    ],
+    [
+      "cmim",
+      "r0 *1 1800,600"
+    ],
+    [
+      "cmim$1",
+      "r0 *1 36200,600"
+    ]
+  ],
+  "compaction": {
+    "source_sha256": "4f2907d3e3859db8bc2e5f80acbb609b631c85d273c9c66a823b9ef9b4bb1550",
+    "output_sha256": "7c1f1609fe0ee8e58895dcbe1613f9524f7b4fa349f7ee33db21cab1df3e5666",
+    "ca2_shift_right_um": 1.2,
+    "vctat_m2_segment_before_um": 32.4,
+    "vctat_m2_segment_after_um": 31.2,
+    "cell_width_before_um": 78.5,
+    "cell_width_after_um": 77.3,
+    "inputs_outputs_unchanged": true
+  }
+}
