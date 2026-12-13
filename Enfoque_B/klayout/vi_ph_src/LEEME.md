@@ -15,7 +15,7 @@ Celda `vi_ph` del Enfoque B: convertidor de tensión a corriente para la entrada
 | `MTR2` | NMOS vertical (rotado 90°, L en vertical), gate a `vin_ph` por la izquierda | 1 / 10 µm |
 | `MTR3` | NMOS vertical (sin rotar, W en vertical), gate a `vdd` por arriba | 10 / 0,34 µm |
 
-`MTR2` y `MTR3` están verticales y uno al lado del otro. El nodo `n_tr` (fuente de `MTR2` y drenador de `MTR3`) se une en la región activa, sin metal. La compuerta de `MTR1` se toma debajo del PMOS y se une a su drenador con Metal1.
+`MTR2` y `MTR3` están verticales y uno al lado del otro. El nodo `n_tr` (fuente de `MTR2` y drenador de `MTR3`) se une en la región activa, sin metal. La compuerta de `MTR1` se toma debajo del PMOS y baja por Metal1 vertical hasta la tira de drenador de `MTR2`, que ya es `s_mtr1`.
 
 ## Alimentación y contactos de cuerpo
 
@@ -24,18 +24,20 @@ Los contactos de cuerpo son rieles hechos con `via_stack` de Activ a Metal1 de d
 - `gnd` abajo, en pSD: contacto de sustrato de los NMOS.
 - `vdd` arriba, en NWell: contacto del pozo. El pozo es uno solo y cubre `MTR1` y el riel.
 
-El Metal1 de cada riel mide 0,5 µm de alto y va de borde a borde de la celda. Los pines `vdd` y `gnd` están sobre esos rieles.
+El Metal1 de cada riel mide 0,5 µm de alto y va de borde a borde de la celda. Los pines `vdd` y `gnd` están sobre esos rieles. El NWell queda a 0,9 µm del borde, como en `fase_gen` y `ref_vbias`; por eso el riel de `vdd` es más corto que el de `gnd`.
 
 ## Interfaz
 
-Contorno (`prBoundary`): 4,00 × 15,63 µm (x de −2,35 a 1,65; y de −2,14 a 13,49). La versión anterior medía 4,51 × 13,55 µm. Es más alta porque ahora lleva los dos rieles.
+Contorno (`prBoundary`): 4,40 × 16,53 µm (x de −2,75 a 1,65; y de −2,14 a 14,39). Creció respecto de la versión anterior (4,00 × 15,63 µm) para dejar el NWell a 0,9 µm del borde.
 
-Las conexiones internas usan Metal1 para tramos locales y Metal2 solo en horizontal. Los pines de señal están en Metal3: la entrada a la izquierda y la salida a la derecha. La celda no usa capas por encima de Metal3.
+Dirección de las capas: Metal1 vertical, salvo los dos rieles de alimentación; Metal2 horizontal. La celda no usa Metal3 para rutear.
+
+Los pines de señal siguen la convención de las celdas de Lautaro: `via_stack` 2 × 2 hasta Metal5 a 0,35 µm del borde, con un cuadrado de 0,70 × 0,61 µm en Metal4 y en Metal5 (datatype 2) y el texto en los dos (datatype 25). La entrada está a la izquierda y la salida a la derecha.
 
 | Pin | Capa | Posición (µm) |
 | --- | --- | --- |
-| `vin_ph` (entrada) | Metal3 | (−2,05; 4,50) |
-| `s_mtr1` (salida) | Metal3 | (1,35; 9,70) |
+| `vin_ph` (entrada) | Metal4 y Metal5, borde izquierdo; la torre arranca en el poly de `MTR2` | (−2,40; 4,50) |
+| `s_mtr1` (salida) | Metal4 y Metal5, borde derecho; la torre arranca en el Metal2 horizontal | (1,30; 9,70) |
 | `vdd` | Metal1, riel superior | y = 12,93 (de 12,68 a 13,18) |
 | `gnd` | Metal1, riel inferior | y = −1,72 (de −1,97 a −1,47) |
 

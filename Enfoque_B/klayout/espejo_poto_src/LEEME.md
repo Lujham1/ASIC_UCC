@@ -9,33 +9,50 @@ Celda `espejo_poto` del Enfoque B: espejo NMOS 2:1 para la corriente del potenci
 
 ## Dispositivos
 
+La fila de NMOS es simétrica (A–B–A) con un dummy en cada punta:
+
+```text
+dummy   M_in (A)   M_out (B)   M_in (A)   dummy
+```
+
 | Esquema | Layout | W/L |
 | --- | --- | --- |
-| `M_in` | NMOS de dos dedos de 2,55 µm (`ng=2`), con el drenador central conectado a `ipoto_in` | 5,1 / 1,2 µm |
-| `M_out` | NMOS de un dedo, a la derecha de `M_in`, con la columna de fuente compartida | 2,55 / 1,2 µm |
-| `M_pmos` | PMOS de un dedo, arriba de `M_out` | 2 / 1 µm |
+| `M_in` | dos NMOS de un dedo, uno a cada lado de `M_out`, en paralelo | 2 × 2,55 / 1,2 µm |
+| `M_out` | NMOS de un dedo, en el centro de la fila | 2,55 / 1,2 µm |
+| `MDN[1:2]` | dummies en las puntas, con compuerta, fuente y drenador a `gnd` | 2,55 / 1,2 µm |
+| `M_pmos` | PMOS de un dedo, centrado arriba de `M_out` | 2 / 1 µm |
 
-`M_in` usa el mismo ancho de dedo que `M_out`, así que la relación 2:1 sale de dos unidades iguales contra una. Las tres compuertas NMOS se unen con una barra de poly arriba de los transistores. El contacto de esa barra está sobre la columna de drenador de `M_in`. El drenador de `M_out` sube por Metal1 hasta el drenador del PMOS, y la compuerta del PMOS se toma justo debajo de él.
+- Las cinco unidades NMOS son la misma PCell, con la misma orientación (fuente a la izquierda, drenador a la derecha) y sin rotar ni espejar. El centro de `M_in` coincide con el de `M_out`.
+- Las difusiones no se comparten: entre regiones activas vecinas hay 0,22 µm (mínimo `Act.b` = 0,21 µm). Compartir difusión obligaría a espejar unidades vecinas.
+- Las compuertas de `M_in` y `M_out` se unen con una barra de poly arriba de la fila. La barra tiene un contacto sobre el drenador de cada mitad de `M_in`.
+- Los dummies se agregaron al esquema como `MDN[1:2]`, igual que en `osc_relax`, para que el LVS los reconozca. No conducen y el LVS los junta en paralelo.
 
 ## Alimentación y contactos de cuerpo
 
 Los contactos de cuerpo son rieles hechos con `via_stack` de Activ a Metal1 de dos filas:
 
-- `gnd` abajo, en pSD: contacto de sustrato de los NMOS.
+- `gnd` abajo, en pSD: contacto de sustrato de los NMOS. Las fuentes y los dummies bajan a este riel con tramos verticales de Metal1.
 - `vdd` arriba, en NWell: contacto del pozo. El pozo es uno solo y cubre el PMOS y el riel.
 
-El Metal1 de cada riel mide 0,5 µm de alto y va de borde a borde de la celda, para unirse con el de la celda vecina. Los pines `vdd` y `gnd` están sobre esos rieles.
+El Metal1 de cada riel mide 0,5 µm de alto y va de borde a borde de la celda, para unirse con el de la celda vecina. Los pines `vdd` y `gnd` están sobre esos rieles. El NWell queda a 0,9 µm del borde, como en `fase_gen` y `ref_vbias`.
 
 ## Interfaz
 
-Contorno (`prBoundary`): 6,20 × 8,58 µm (x de −0,60 a 5,60; y de −1,24 a 7,34). La versión anterior medía 8,27 × 12,83 µm.
+Contorno (`prBoundary`): 11,48 × 9,48 µm (x de −0,60 a 10,88; y de −1,24 a 8,24).
 
-Las conexiones internas usan Metal1 para tramos locales y Metal2 solo en horizontal. Los pines de señal están en Metal3: la entrada a la izquierda y la salida a la derecha. La celda no usa capas por encima de Metal3.
+Dirección de las capas: Metal1 vertical, salvo los dos rieles de alimentación; Metal2 horizontal. La celda no usa Metal3 para rutear.
+
+| Red | Recorrido |
+| --- | --- |
+| `ipoto_in` | Metal2 horizontal a y = 2,85, desde el borde izquierdo hasta el drenador de la segunda mitad de `M_in` |
+| `s_mpmos` | Metal1 vertical del drenador de `M_out` al del PMOS; Metal2 horizontal a y = 3,55 que une compuerta y drenador del PMOS y sale al borde derecho |
+
+Los pines de señal siguen la convención de las celdas de Lautaro: `via_stack` 2 × 2 de Metal2 a Metal5 a 0,35 µm del borde, con un cuadrado de 0,70 × 0,61 µm en Metal4 y en Metal5 (datatype 2) y el texto en los dos (datatype 25). La entrada está a la izquierda y la salida a la derecha.
 
 | Pin | Capa | Posición (µm) |
 | --- | --- | --- |
-| `ipoto_in` (entrada) | Metal3 | (−0,30; 2,88) |
-| `s_mpmos` (salida) | Metal3 | (5,30; 3,00) |
+| `ipoto_in` (entrada) | Metal4 y Metal5, borde izquierdo | (−0,25; 2,85) |
+| `s_mpmos` (salida) | Metal4 y Metal5, borde derecho | (10,53; 3,55) |
 | `vdd` | Metal1, riel superior | y = 6,78 (de 6,53 a 7,03) |
 | `gnd` | Metal1, riel inferior | y = −0,82 (de −1,07 a −0,57) |
 
@@ -45,7 +62,7 @@ En el TOP actual, el pin `vdd` va a `vvdd`. El alto de celda y el ancho del riel
 
 Se corrió con los scripts del PDK fijado, contra la netlist exportada de Xschem (LVS netlist y top level como `.subckt`):
 
-- LVS (`run_lvs.py --disable_tap_extraction`): `Comparison mode: PASS (netlists match)`.
+- LVS (`run_lvs.py --disable_tap_extraction`): `Comparison mode: PASS (netlists match)`. El extractor junta las dos mitades de `M_in` en un transistor de W = 5,1 µm y los dos dummies en uno de 5,1 µm con todos los terminales a `gnd`.
 - DRC (`run_drc.py --antenna --no_density`, modo `deep`): sin violaciones.
 
 Capturas de los navegadores de KLayout con el final de cada registro: [`DRC_espejo_poto.png`](DRC_espejo_poto.png) · [`LVS_espejo_poto.png`](LVS_espejo_poto.png).
@@ -54,6 +71,4 @@ No se verificó la densidad, que según Lautaro se resuelve a nivel TOP.
 
 ## Pendiente
 
-- Dummies: a definir a nivel TOP según las celdas vecinas.
 - Alto de celda, ancho del riel y largo del riel, según el power grid.
-- Alternativa de centroide común: [`propuesta_aba.md`](propuesta_aba.md) (corresponde a la versión anterior).
