@@ -1,0 +1,989 @@
+* NGSPICE file created from bandgap.ext - technology: ihp-sg13g2
+
+.subckt bandgap_pex vdd vp1 vp2 vref vdd2x gnd
+X0 gnd gnd.t7 gnd gnd npn13g2 we=70n le=0.9u
+X1 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X2 bjt_pair_0.vbe1 bjt_pair_0.vbe1 gnd gnd npn13g2 we=70n le=0.9u
+X3 ptat_stage_0.bot vp2.t9 ptat_stage_0.bot_prev.t6 gnd.t73 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X4 ptat_stage_0.bot vp1.t9 ptat_stage_0.top_prev.t3 gnd.t79 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X5 ptat_stage_0.top.t1 sc_bias_1.vp2b.t11 ptat_stage_0.top_prev.t1 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X6 vp1.t5 vdd2x dpantenna l=1.34u w=1.05u
+X7 ptat_stage_2.top.t6 ptat_stage_2.bot.t0 cap_cmim l=23.04u w=23.04u
+X8 vp2.t6 vdd2x dpantenna l=1.34u w=1.05u
+X9 ctat_div_0.Ll_1.B gnd.t4 cap_cmim l=25.77u w=25.77u
+X10 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X11 bjt_pair_0.vbe1.t4 vp2.t3 sc_bias_0.Ll_0.A gnd.t62 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X12 vref.t0 sc_bias_1.vp1b.t5 ptat_stage_0.top.t0 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X13 sc_bias_1.Ll_1.B sc_bias_1.vp2b.t2 vdd.t2 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X14 bjt_pair_0.vbe2.t11 vp2.t2 sc_bias_1.Ll_0.A gnd.t61 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X15 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X16 ctat_div_0.Ll_1.B sc_bias_1.vp1b.t4 ctat_div_0.vctat.t0 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X17 ctat_div_0.Ll_1.B vp2.t4 gnd.t4 gnd.t44 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X18 ptat_stage_2.bot.t6 vp2.t11 bjt_pair_0.vbe2.t10 gnd.t75 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X19 ptat_stage_2.bot.t5 vp1.t11 ctat_div_0.vctat.t5 gnd.t81 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X20 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X21 ptat_stage_0.top_prev.t2 sc_bias_1.vp2b.t12 ptat_stage_2.top.t2 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X22 sc_bias_1.vp2b.t1 vp2.t8 vdd2x vdd2x sg13_lv_pmos ad=0.68p pd=4.68u as=0.38p ps=2.38u w=2u l=0.13u
+X23 ptat_stage_0.top_prev.t6 ptat_stage_0.bot_prev.t0 cap_cmim l=23.04u w=23.04u
+X24 ctat_div_0.vctat.t6 vp2.t5 bjt_pair_0.vbe1.t3 gnd.t71 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X25 sc_bias_0.Ll_0.A vp1.t3 vdd.t4 gnd.t56 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X26 sc_bias_1.vp2b.t0 vp2.t8 gnd.t41 gnd.t45 sg13_lv_nmos ad=0.34p pd=2.68u as=0.19p ps=1.38u w=1u l=0.13u
+X27 sc_bias_1.Ll_0.A sc_bias_1.Ll_1.B cap_cmim l=36.46u w=36.46u
+X28 sc_bias_1.Ll_0.A vp1.t2 vdd.t5 gnd.t55 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X29 vref.t2 gnd.t46 cap_cmim l=63.18999u w=63.18999u
+X30 sc_bias_0.Ll_1.B sc_bias_1.vp2b.t3 vdd.t3 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X31 ptat_stage_0.top.t3 vp2.t12 ptat_stage_0.top_prev.t4 gnd.t76 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X32 bjt_pair_0.vbe1.t6 gnd.t0 cap_cmim l=36.46u w=36.46u
+X33 bjt_pair_0.vbe2.t17 gnd.t2 cap_cmim l=36.46u w=36.46u
+X34 gnd gnd.t34 gnd gnd npn13g2 we=70n le=0.9u
+X35 ptat_stage_0.bot sc_bias_1.vp1b.t6 ptat_stage_0.top_prev.t0 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X36 gnd gnd.t11 gnd gnd npn13g2 we=70n le=0.9u
+X37 ptat_stage_0.bot_prev.t5 vp1.t10 ptat_stage_2.top.t3 gnd.t80 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X38 ptat_stage_0.bot sc_bias_1.vp2b.t8 ptat_stage_0.bot_prev.t3 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X39 gnd gnd.t31 gnd gnd npn13g2 we=70n le=0.9u
+X40 ptat_stage_0.bot_prev.t7 vp2.t10 ptat_stage_2.bot.t7 gnd.t74 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X41 ptat_stage_0.top.t4 ptat_stage_0.bot cap_cmim l=23.04u w=23.04u
+X42 gnd gnd.t7 gnd gnd npn13g2 we=70n le=0.9u
+X43 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X44 gnd gnd.t13 gnd gnd npn13g2 we=70n le=0.9u
+X45 gnd gnd.t20 gnd gnd npn13g2 we=70n le=0.9u
+X46 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X47 gnd gnd.t28 gnd gnd npn13g2 we=70n le=0.9u
+X48 gnd gnd.t9 gnd gnd npn13g2 we=70n le=0.9u
+X49 bjt_pair_0.vbe2.t9 sc_bias_1.vp2b.t4 sc_bias_1.Ll_0.A vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X50 gnd.t42 vp2.t7 dantenna l=0.78u w=0.78u
+X51 gnd gnd.t7 gnd gnd npn13g2 we=70n le=0.9u
+X52 gnd gnd.t15 gnd gnd npn13g2 we=70n le=0.9u
+X53 gnd gnd.t22 gnd gnd npn13g2 we=70n le=0.9u
+X54 ctat_div_0.Ll_1.B sc_bias_1.vp2b.t6 gnd.t4 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X55 gnd.t2 vp1.t0 sc_bias_1.Ll_1.B gnd.t39 sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X56 gnd gnd.t26 gnd gnd npn13g2 we=70n le=0.9u
+X57 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X58 ctat_div_0.vctat.t2 sc_bias_1.vp2b.t7 bjt_pair_0.vbe1.t1 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X59 sc_bias_0.Ll_1.B vp2.t1 vdd.t6 gnd.t58 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X60 sc_bias_1.Ll_0.A sc_bias_1.vp1b.t2 vdd.t0 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X61 vref.t1 vp1.t8 ptat_stage_0.top.t2 gnd.t72 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X62 gnd.t36 vp1.t6 dantenna l=0.78u w=0.78u
+X63 gnd gnd.t26 gnd gnd npn13g2 we=70n le=0.9u
+X64 gnd gnd.t18 gnd gnd npn13g2 we=70n le=0.9u
+X65 ctat_div_0.Ll_1.B vp1.t4 ctat_div_0.vctat.t4 gnd.t70 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X66 sc_bias_1.Ll_1.B vp2.t0 vdd.t7 gnd.t57 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X67 gnd gnd.t24 gnd gnd npn13g2 we=70n le=0.9u
+X68 ptat_stage_2.top.t1 sc_bias_1.vp2b.t13 ctat_div_0.vctat.t3 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X69 bjt_pair_0.vbe1.t2 sc_bias_1.vp2b.t5 sc_bias_0.Ll_0.A vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X70 ptat_stage_2.top.t4 vp2.t14 ctat_div_0.vctat.t7 gnd.t78 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X71 gnd.t0 vp1.t1 sc_bias_0.Ll_1.B gnd.t38 sg13_lv_nmos ad=0.68p pd=4.68u as=0.68p ps=4.68u w=2u l=0.13u
+X72 sc_bias_0.Ll_0.A sc_bias_0.Ll_1.B cap_cmim l=36.46u w=36.46u
+X73 ptat_stage_0.top_prev.t5 vp2.t13 ptat_stage_2.top.t5 gnd.t77 sg13_lv_nmos ad=0.1005p pd=1.34u as=0.1005p ps=1.34u w=0.15u l=0.13u
+X74 bjt_pair_0.vbe2 bjt_pair_0.vbe2 gnd gnd npn13g2 we=70n le=0.9u
+X75 ptat_stage_2.bot.t3 sc_bias_1.vp2b.t10 bjt_pair_0.vbe2.t8 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X76 ptat_stage_2.bot.t2 sc_bias_1.vp1b.t8 ctat_div_0.vctat.t1 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X77 ptat_stage_0.bot_prev.t2 sc_bias_1.vp1b.t7 ptat_stage_2.top.t0 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X78 ctat_div_0.vctat.t8 gnd.t4 cap_cmim l=32.61u w=32.61u
+X79 ptat_stage_0.bot_prev.t4 sc_bias_1.vp2b.t9 ptat_stage_2.bot.t4 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X80 sc_bias_0.Ll_0.A sc_bias_1.vp1b.t3 vdd.t1 vdd2x sg13_lv_pmos ad=0.102p pd=1.28u as=0.102p ps=1.28u w=0.3u l=0.13u
+X81 vdd2x vp1.t7 sc_bias_1.vp1b.t1 vdd2x sg13_lv_pmos ad=0.38p pd=2.38u as=0.68p ps=4.68u w=2u l=0.13u
+X82 gnd.t41 vp1.t7 sc_bias_1.vp1b.t0 gnd.t40 sg13_lv_nmos ad=0.19p pd=1.38u as=0.34p ps=2.68u w=1u l=0.13u
+C0 sc_bias_1.vp2b.n0 sc_bias_1.vp1b.n0 7.11038f
+C1 sc_bias_1.vp2b.n0 ptat_stage_2.top.t6 0.82985f
+C2 sc_bias_1.vp2b.n0 ptat_stage_2.bot.t0 0.57486f
+C3 sc_bias_1.vp2b.n0 ptat_stage_0.top_prev.t6 0.8744f
+C4 sc_bias_1.vp2b.n0 ptat_stage_0.top.t4 0.54733f
+C5 sc_bias_1.vp2b.n0 ptat_stage_0.bot_prev.t0 0.5226f
+C6 sc_bias_1.vp2b.n0 ctat_div_0.vctat.t8 1.22608f
+C7 sc_bias_1.vp2b.n0 vdd2x 0.05272f
+C8 sc_bias_1.vp2b.n0 vdd2x 0.05261f
+C9 sc_bias_1.vp2b.n0 vdd2x 0.05261f
+C10 sc_bias_1.vp2b.n0 vdd2x 0.05269f
+C11 sc_bias_1.vp2b.n0 vdd2x 0.05272f
+C12 sc_bias_1.vp2b.n0 vdd2x 0.13764f
+C13 sc_bias_1.vp2b.n0 vdd2x 0.05261f
+C14 sc_bias_1.vp2b.n0 vdd2x 0.05272f
+C15 sc_bias_1.vp2b.n0 vdd2x 0.05261f
+C16 sc_bias_1.vp2b.n0 vdd2x 0.045f
+C17 sc_bias_1.vp2b.n0 vdd2x 0.13764f
+C18 sc_bias_1.vp2b.n0 bjt_pair_0.vbe2 0.55709f
+C19 sc_bias_1.vp2b.n0 bjt_pair_0.vbe1 0.62278f
+C20 sc_bias_1.vp2b.n0 ctat_div_0.Ll_1.B 1.0896f
+C21 sc_bias_1.vp2b.n0 sc_bias_0.Ll_0.A 0.42883f
+C22 sc_bias_1.vp2b.n0 sc_bias_0.Ll_1.B 0.28725f
+C23 sc_bias_1.vp2b.n0 ptat_stage_0.bot 0.04911f
+C24 sc_bias_1.vp2b.n0 sc_bias_1.Ll_0.A 0.42883f
+C25 sc_bias_1.vp2b.n0 sc_bias_1.Ll_1.B 0.28725f
+C26 sc_bias_1.vp2b.n0 vdd2x 6.08154f
+C27 sc_bias_1.vp2b.n0 vp2 29.0682f
+C28 sc_bias_1.vp2b.n0 vp1 1.60425f
+C29 sc_bias_1.vp2b.n0 vdd 0.11401f
+C30 sc_bias_1.vp1b.n0 ptat_stage_2.top.t6 0.5773f
+C31 sc_bias_1.vp1b.n0 ptat_stage_2.bot.t0 0.22997f
+C32 sc_bias_1.vp1b.n0 ptat_stage_0.top_prev.t6 1.90579f
+C33 sc_bias_1.vp1b.n0 ptat_stage_0.top.t4 2.28939f
+C34 sc_bias_1.vp1b.n0 ptat_stage_0.bot_prev.t0 0.27056f
+C35 sc_bias_1.vp1b.n0 ctat_div_0.vctat.t8 0.55773f
+C36 sc_bias_1.vp1b.n0 vdd2x 0.05269f
+C37 sc_bias_1.vp1b.n0 vdd2x 0.05269f
+C38 sc_bias_1.vp1b.n0 vdd2x 0.06843f
+C39 sc_bias_1.vp1b.n0 vdd2x 0.05269f
+C40 sc_bias_1.vp1b.n0 vdd2x 0.07047f
+C41 sc_bias_1.vp1b.n0 vdd2x 0.05269f
+C42 sc_bias_1.vp1b.n0 vdd2x 0.06794f
+C43 sc_bias_1.vp1b.n0 vdd2x 0.065f
+C44 sc_bias_1.vp1b.n0 bjt_pair_0.vbe2 0.48305f
+C45 sc_bias_1.vp1b.n0 bjt_pair_0.vbe1 0.264f
+C46 sc_bias_1.vp1b.n0 ctat_div_0.Ll_1.B 0.68958f
+C47 sc_bias_1.vp1b.n0 sc_bias_0.Ll_0.A 0.20145f
+C48 sc_bias_1.vp1b.n0 sc_bias_0.Ll_1.B 0.0803f
+C49 sc_bias_1.vp1b.n0 ptat_stage_0.bot 0.04655f
+C50 sc_bias_1.vp1b.n0 sc_bias_1.Ll_0.A 0.20082f
+C51 sc_bias_1.vp1b.n0 sc_bias_1.Ll_1.B 0.08022f
+C52 sc_bias_1.vp1b.n0 vdd2x 8.67888f
+C53 sc_bias_1.vp1b.n0 vp2 0.67808f
+C54 sc_bias_1.vp1b.n0 vp1 25.9916f
+C55 sc_bias_1.vp1b.n0 vdd 22.3138f
+C56 sc_bias_1.vp1b.n0 vref 0.07309f
+C57 ptat_stage_2.top.t6 ptat_stage_2.bot.t0 14.0632f
+C58 ptat_stage_2.top.t6 ptat_stage_0.top_prev.t6 0.29141f
+C59 ptat_stage_2.top.t6 ptat_stage_0.bot_prev.t0 0.35815f
+C60 ptat_stage_2.top.t6 ctat_div_0.vctat.t8 1.19128f
+C61 ptat_stage_2.top.t6 vdd2x 0.039f
+C62 ptat_stage_2.top.t6 vdd2x 0.02989f
+C63 ptat_stage_2.top.t6 vdd2x 0.02917f
+C64 ptat_stage_2.top.t6 bjt_pair_0.vbe2 0.06347f
+C65 ptat_stage_2.top.t6 vdd2x 4.13024f
+C66 ptat_stage_2.top.t6 vp2 1.29451f
+C67 ptat_stage_2.top.t6 vp1 0.47545f
+C68 ptat_stage_2.bot.t0 ptat_stage_0.top_prev.t6 0.0335f
+C69 ptat_stage_2.bot.t0 ptat_stage_0.bot_prev.t0 1.03236f
+C70 ptat_stage_2.bot.t0 ctat_div_0.vctat.t8 0.41298f
+C71 ptat_stage_2.bot.t0 vdd2x 0.03636f
+C72 ptat_stage_2.bot.t0 vdd2x 0.03855f
+C73 ptat_stage_2.bot.t0 vdd2x 0.03409f
+C74 ptat_stage_2.bot.t0 bjt_pair_0.vbe2 0.28514f
+C75 ptat_stage_2.bot.t0 vdd2x 2.67136f
+C76 ptat_stage_2.bot.t0 vp2 0.49469f
+C77 ptat_stage_2.bot.t0 vp1 0.06391f
+C78 ptat_stage_0.top_prev.t6 ptat_stage_0.top.t4 0.33229f
+C79 ptat_stage_0.top_prev.t6 ptat_stage_0.bot_prev.t0 16.2791f
+C80 ptat_stage_0.top_prev.t6 vdd2x 0.039f
+C81 ptat_stage_0.top_prev.t6 vdd2x 0.02989f
+C82 ptat_stage_0.top_prev.t6 vdd2x 0.02917f
+C83 ptat_stage_0.top_prev.t6 ptat_stage_0.bot 0.33365f
+C84 ptat_stage_0.top_prev.t6 vdd2x 5.74551f
+C85 ptat_stage_0.top_prev.t6 vp2 1.26632f
+C86 ptat_stage_0.top_prev.t6 vp1 0.44816f
+C87 ptat_stage_0.top.t4 ptat_stage_0.bot_prev.t0 0.48524f
+C88 ptat_stage_0.top.t4 vdd2x 0.03969f
+C89 ptat_stage_0.top.t4 vdd2x 0.02953f
+C90 ptat_stage_0.top.t4 ptat_stage_0.bot 2.39122f
+C91 ptat_stage_0.top.t4 vdd2x 4.93603f
+C92 ptat_stage_0.top.t4 vp2 0.09988f
+C93 ptat_stage_0.top.t4 vp1 0.56498f
+C94 ptat_stage_0.top.t4 vref 0.71582f
+C95 ptat_stage_0.bot_prev.t0 vdd2x 0.03636f
+C96 ptat_stage_0.bot_prev.t0 vdd2x 0.03855f
+C97 ptat_stage_0.bot_prev.t0 vdd2x 0.03409f
+C98 ptat_stage_0.bot_prev.t0 ptat_stage_0.bot 0.44383f
+C99 ptat_stage_0.bot_prev.t0 vdd2x 2.80868f
+C100 ptat_stage_0.bot_prev.t0 vp2 0.46079f
+C101 ptat_stage_0.bot_prev.t0 vp1 0.10918f
+C102 ctat_div_0.vctat.t8 vdd2x 0.02989f
+C103 ctat_div_0.vctat.t8 vdd2x 0.02883f
+C104 ctat_div_0.vctat.t8 vdd2x 0.03198f
+C105 ctat_div_0.vctat.t8 vdd2x 0.02917f
+C106 ctat_div_0.vctat.t8 bjt_pair_0.vbe2 0.16115f
+C107 ctat_div_0.vctat.t8 bjt_pair_0.vbe1 0.43208f
+C108 ctat_div_0.vctat.t8 ctat_div_0.Ll_1.B 1.85945f
+C109 ctat_div_0.vctat.t8 vdd2x 6.20089f
+C110 ctat_div_0.vctat.t8 vp2 1.69204f
+C111 ctat_div_0.vctat.t8 vp1 0.44942f
+C113 vdd2x bjt_pair_0.vbe1 0.04252f
+C115 vdd2x bjt_pair_0.vbe2 0.03409f
+C117 vdd2x ctat_div_0.Ll_1.B 0.02914f
+C120 vdd2x ctat_div_0.Ll_1.B 0.02645f
+C123 vdd2x bjt_pair_0.vbe1 0.03518f
+C124 vdd2x sc_bias_0.Ll_0.A 0.10699f
+C125 vdd2x sc_bias_0.Ll_1.B 0.03271f
+C127 vdd2x vp2 0.01734f
+C128 vdd2x vp1 0.01127f
+C129 vdd2x vdd 0.06391f
+C133 vdd2x ptat_stage_0.bot 0.03636f
+C136 vdd2x vp2 0.05808f
+C137 vdd2x vp1 0.06427f
+C138 vdd2x ptat_stage_0.bot 0.03855f
+C140 vdd2x bjt_pair_0.vbe2 0.03469f
+C141 vdd2x sc_bias_1.Ll_0.A 0.10682f
+C142 vdd2x sc_bias_1.Ll_1.B 0.03271f
+C144 vdd2x vp2 0.01734f
+C145 vdd2x vp1 0.01065f
+C146 vdd2x vdd 0.06517f
+C148 vdd2x vref 0.03681f
+C149 bjt_pair_0.vbe2 bjt_pair_0.vbe1 10.4494f
+C150 bjt_pair_0.vbe2 sc_bias_1.Ll_0.A 0.20603f
+C151 bjt_pair_0.vbe2 sc_bias_1.Ll_1.B 0.01817f
+C152 bjt_pair_0.vbe2 vdd2x 5.60179f
+C153 bjt_pair_0.vbe2 vp2 0.82695f
+C154 bjt_pair_0.vbe2 vp1 2.15924f
+C155 bjt_pair_0.vbe2 vdd 9.85689f
+C156 bjt_pair_0.vbe1 ctat_div_0.Ll_1.B 0.13775f
+C157 bjt_pair_0.vbe1 sc_bias_0.Ll_0.A 0.20651f
+C158 bjt_pair_0.vbe1 sc_bias_0.Ll_1.B 0.01746f
+C159 bjt_pair_0.vbe1 vdd2x 5.44037f
+C160 bjt_pair_0.vbe1 vp2 0.46565f
+C161 bjt_pair_0.vbe1 vp1 0.29665f
+C162 bjt_pair_0.vbe1 vdd 0.15712f
+C163 ctat_div_0.Ll_1.B vdd2x 1.80174f
+C164 ctat_div_0.Ll_1.B vp2 0.76882f
+C165 ctat_div_0.Ll_1.B vp1 0.57835f
+C166 sc_bias_0.Ll_0.A sc_bias_0.Ll_1.B 4.07262f
+C167 sc_bias_0.Ll_0.A sc_bias_1.Ll_0.A 0.97096f
+C168 sc_bias_0.Ll_0.A sc_bias_1.Ll_1.B 0.03206f
+C169 sc_bias_0.Ll_0.A vdd2x 6.19275f
+C170 sc_bias_0.Ll_0.A vp2 0.27719f
+C171 sc_bias_0.Ll_0.A vp1 0.11542f
+C172 sc_bias_0.Ll_0.A vdd 1.23035f
+C173 sc_bias_0.Ll_1.B sc_bias_1.Ll_0.A 0.03265f
+C174 sc_bias_0.Ll_1.B sc_bias_1.Ll_1.B 0.42927f
+C175 sc_bias_0.Ll_1.B vdd2x 1.24128f
+C176 sc_bias_0.Ll_1.B vp2 0.43719f
+C177 sc_bias_0.Ll_1.B vp1 0.66704f
+C178 sc_bias_0.Ll_1.B vdd 0.49104f
+C179 ptat_stage_0.bot vdd2x 0.44118f
+C180 ptat_stage_0.bot vp2 0.04645f
+C181 ptat_stage_0.bot vp1 0.03699f
+C182 ptat_stage_0.bot vref 0.01366f
+C183 sc_bias_1.Ll_0.A sc_bias_1.Ll_1.B 4.07262f
+C184 sc_bias_1.Ll_0.A vdd2x 6.17419f
+C185 sc_bias_1.Ll_0.A vp2 0.27719f
+C186 sc_bias_1.Ll_0.A vp1 0.115f
+C187 sc_bias_1.Ll_0.A vdd 1.28343f
+C188 sc_bias_1.Ll_1.B vdd2x 0.97126f
+C189 sc_bias_1.Ll_1.B vp2 0.43719f
+C190 sc_bias_1.Ll_1.B vp1 0.66682f
+C191 sc_bias_1.Ll_1.B vdd 0.93312f
+C192 m4_20716_30169# m5_20716_30169# 0.02754f
+C193 m4_20716_30169# vdd2x 0.10864f
+C194 m4_16316_29951# m5_16316_29951# 0.02754f
+C195 m4_16316_29951# vdd2x 0.10508f
+C196 m4_20716_28791# m5_20716_28791# 0.02754f
+C197 m4_20716_28791# vdd2x 0.094f
+C198 m4_16316_28151# m5_16316_28151# 0.02754f
+C199 m4_16316_28151# vdd2x 0.09457f
+C200 m4_20716_27489# m5_20716_27489# 0.02754f
+C201 m4_20716_27489# vdd2x 0.09331f
+C202 m4_16316_26351# m5_16316_26351# 0.02754f
+C203 m4_16316_26351# vdd2x 0.06623f
+C204 m4_20716_22551# m5_20716_22551# 0.02754f
+C205 m4_20716_22551# vdd2x 0.10131f
+C206 m4_20716_21249# m5_20716_21249# 0.02754f
+C207 m4_20716_21249# vdd2x 0.09324f
+C208 m4_20716_17689# m5_20716_17689# 0.02754f
+C209 m4_20716_17689# vdd2x 0.09544f
+C210 m4_20716_16311# m5_20716_16311# 0.02754f
+C211 m4_20716_16311# vdd2x 0.13123f
+C212 m4_20716_15009# m5_20716_15009# 0.02754f
+C213 m4_20716_15009# vdd2x 0.1048f
+C214 m5_16316_29951# vdd2x 0.05485f
+C215 m5_16316_28151# vdd2x 0.0443f
+C216 m5_16316_26351# vdd2x 0.02499f
+C217 m5_20716_30169# vdd2x 0.05914f
+C218 m5_20716_28791# vdd2x 0.04237f
+C219 m5_20716_27489# vdd2x 0.04086f
+C220 m5_20716_22551# vdd2x 0.05092f
+C221 m5_20716_21249# vdd2x 0.04128f
+C222 m5_20716_17689# vdd2x 0.04508f
+C223 m5_20716_16311# vdd2x 0.11939f
+C224 m5_20716_15009# vdd2x 0.05342f
+C225 vdd2x vp2 1.20941f
+C226 vdd2x vp1 2.19164f
+C227 vdd2x vdd 0.69759f
+C228 vdd2x vref 12.7586f
+C229 vp2 vp1 16.6263f
+C230 vp2 vdd 32.3639f
+C231 vp1 vdd 0.95218f
+C232 vp1 vref 0.08718f
+R0 vref vref.n0 54.0721
+R1 vref.n0 vref.t2 6.73732
+R2 vref.t0 vref.t1 353.08
+R3 vref.t0 vref.n0 44.5966
+R4 vref.t1 vref.n0 44.6318
+R5 vp2.n4 vp2.n3 29.8358
+R6 vp2 vp2.n4 18.315
+R7 vp2.t14 vp2.n0 53.937
+R8 vp2.t14 vp2.t11 133.166
+R9 vp2.n0 vp2.t11 98.9526
+R10 vp2.n0 vp2.t5 46.9015
+R11 vp2.n0 vp2.t4 96.3056
+R12 vp2.t5 vp2.t4 157.71
+R13 vp2.t13 vp2.n1 64.2829
+R14 vp2.t13 vp2.t10 116.793
+R15 vp2.n1 vp2.t10 117.933
+R16 vp2.t3 vp2.t1 63.6151
+R17 vp2.t3 vp2.n1 106.668
+R18 vp2.t1 vp2.n1 103.203
+R19 vp2.n0 vp2.n2 47.2446
+R20 vp2.n0 vp2.n1 31.8095
+R21 vp2.n2 vp2.n1 31.1934
+R22 vp2.t12 vp2.n2 53.2572
+R23 vp2.t12 vp2.t9 134.662
+R24 vp2.n2 vp2.t9 97.7054
+R25 vp2.t8 vp2.n2 133.445
+R26 vp2.t8 vp2.n3 76.5638
+R27 vp2.n2 vp2.n3 25.2968
+R28 vp2.t2 vp2.t0 63.9424
+R29 vp2.t2 vp2.n3 104.897
+R30 vp2.t0 vp2.n3 101.487
+R31 vp2.t6 vp2.t7 10.4199
+R32 vp2.t6 vp2.n4 69.5035
+R33 vp2.t7 vp2.n4 89.9898
+R34 vp1.n2 vp1.t8 65.7505
+R35 vp1.n0 vp1.t7 42.6011
+R36 vp1 vp1.n3 17.2957
+R37 vp1.n3 vp1.n2 2.53857
+R38 vp1.n0 vp1.t2 130.093
+R39 vp1.n0 vp1.t0 124.192
+R40 vp1.t2 vp1.t0 92.0193
+R41 vp1.t4 vp1.n1 56.1397
+R42 vp1.t4 vp1.t11 318.916
+R43 vp1.n1 vp1.t11 58.93
+R44 vp1.n1 vp1.t3 120.484
+R45 vp1.n1 vp1.t1 115.02
+R46 vp1.t3 vp1.t1 94.7536
+R47 vp1.n1 vp1.n0 30.4018
+R48 vp1.n1 vp1.t10 61.7253
+R49 vp1.n0 vp1.t10 216.583
+R50 vp1.n0 vp1.n2 41.4225
+R51 vp1.n0 vp1.t9 78.2042
+R52 vp1.n2 vp1.t9 182.673
+R53 vp1.t5 vp1.t6 10.6516
+R54 vp1.t5 vp1.n3 67.5769
+R55 vp1.t6 vp1.n3 52.0836
+R56 vdd.t3 vdd.t6 188.231
+R57 vdd.t3 vdd.n0 42.2426
+R58 vdd.t6 vdd.n0 72.9784
+R59 vdd.t1 vdd.t4 112.406
+R60 vdd.t1 vdd.n0 71.9537
+R61 vdd.t4 vdd.n0 124.308
+R62 vdd.t2 vdd.t7 188.231
+R63 vdd.t2 vdd.n1 42.2426
+R64 vdd.t7 vdd.n1 72.9784
+R65 vdd.t0 vdd.t5 112.406
+R66 vdd.t0 vdd.n1 71.9537
+R67 vdd.t5 vdd.n1 124.308
+R68 vdd.n0 vdd 313.445
+R69 vdd.n0 vdd.n1 121.468
+R70 vdd vdd.n1 38.6607
+R71 sc_bias_1.vp2b.n3 sc_bias_1.vp2b.n2 25.7245
+R72 sc_bias_1.vp2b.n0 sc_bias_1.vp2b.n1 18.1656
+R73 sc_bias_1.vp2b.t0 sc_bias_1.vp2b.n3 14.4053
+R74 sc_bias_1.vp2b.n2 sc_bias_1.vp2b.n0 13.6028
+R75 sc_bias_1.vp2b.t1 sc_bias_1.vp2b.t0 4.42089
+R76 sc_bias_1.vp2b.t13 sc_bias_1.vp2b.n1 43.6842
+R77 sc_bias_1.vp2b.t13 sc_bias_1.vp2b.t10 179.389
+R78 sc_bias_1.vp2b.n1 sc_bias_1.vp2b.t10 78.968
+R79 sc_bias_1.vp2b.n1 sc_bias_1.vp2b.t7 56.0201
+R80 sc_bias_1.vp2b.n1 sc_bias_1.vp2b.t6 111.41
+R81 sc_bias_1.vp2b.t7 sc_bias_1.vp2b.t6 146.968
+R82 sc_bias_1.vp2b.t12 sc_bias_1.vp2b.n0 50.6736
+R83 sc_bias_1.vp2b.t12 sc_bias_1.vp2b.t9 149.275
+R84 sc_bias_1.vp2b.n0 sc_bias_1.vp2b.t9 91.6027
+R85 sc_bias_1.vp2b.t5 sc_bias_1.vp2b.t3 64.4278
+R86 sc_bias_1.vp2b.t5 sc_bias_1.vp2b.n0 99.096
+R87 sc_bias_1.vp2b.t3 sc_bias_1.vp2b.n0 102.477
+R88 sc_bias_1.vp2b.t11 sc_bias_1.vp2b.n2 50.6736
+R89 sc_bias_1.vp2b.t11 sc_bias_1.vp2b.t8 149.275
+R90 sc_bias_1.vp2b.n2 sc_bias_1.vp2b.t8 91.6027
+R91 sc_bias_1.vp2b.t4 sc_bias_1.vp2b.t2 63.0895
+R92 sc_bias_1.vp2b.t4 sc_bias_1.vp2b.n3 106.141
+R93 sc_bias_1.vp2b.t2 sc_bias_1.vp2b.n3 109.761
+R94 sc_bias_1.vp1b.n0 sc_bias_1.vp1b.t3 71.3801
+R95 sc_bias_1.vp1b.t1 sc_bias_1.vp1b.t0 2.93439
+R96 sc_bias_1.vp1b.t4 sc_bias_1.vp1b.n0 59.4913
+R97 sc_bias_1.vp1b.t4 sc_bias_1.vp1b.t8 301.026
+R98 sc_bias_1.vp1b.n0 sc_bias_1.vp1b.t8 57.9273
+R99 sc_bias_1.vp1b.n0 sc_bias_1.vp1b.n1 35.6404
+R100 sc_bias_1.vp1b.n0 sc_bias_1.vp1b.t7 55.3784
+R101 sc_bias_1.vp1b.n1 sc_bias_1.vp1b.t7 276.74
+R102 sc_bias_1.vp1b.n1 sc_bias_1.vp1b.t5 86.7175
+R103 sc_bias_1.vp1b.n1 sc_bias_1.vp1b.t6 47.2314
+R104 sc_bias_1.vp1b.t5 sc_bias_1.vp1b.t6 2761.37
+R105 sc_bias_1.vp1b.n1 sc_bias_1.vp1b.t2 112.909
+R106 sc_bias_1.vp1b.n1 sc_bias_1.vp1b.t0 20.3313
+R107 sc_bias_1.vp1b.t2 sc_bias_1.vp1b.t0 352.205
+R108 ptat_stage_2.top.n1 ptat_stage_2.top.n0 81.1567
+R109 ptat_stage_2.top.n0 ptat_stage_2.top.t6 20.2305
+R110 ptat_stage_2.top.t1 ptat_stage_2.top.t4 135.899
+R111 ptat_stage_2.top.t1 ptat_stage_2.top.n0 75.136
+R112 ptat_stage_2.top.t4 ptat_stage_2.top.n0 75.4618
+R113 ptat_stage_2.top.t2 ptat_stage_2.top.t5 140.21
+R114 ptat_stage_2.top.t2 ptat_stage_2.top.n1 72.7547
+R115 ptat_stage_2.top.t5 ptat_stage_2.top.n1 72.8007
+R116 ptat_stage_2.top.t0 ptat_stage_2.top.t3 123.374
+R117 ptat_stage_2.top.t0 ptat_stage_2.top.n1 84.762
+R118 ptat_stage_2.top.t3 ptat_stage_2.top.n1 84.8156
+R119 ptat_stage_2.bot.n1 ptat_stage_2.bot.t5 35.7858
+R120 ptat_stage_2.bot.t2 ptat_stage_2.bot.n1 35.6312
+R121 ptat_stage_2.bot.t4 ptat_stage_2.bot.t7 82.4137
+R122 ptat_stage_2.bot.t4 ptat_stage_2.bot.n0 267.512
+R123 ptat_stage_2.bot.t7 ptat_stage_2.bot.n0 267.68
+R124 ptat_stage_2.bot.t3 ptat_stage_2.bot.t6 205.424
+R125 ptat_stage_2.bot.t3 ptat_stage_2.bot.n0 54.6197
+R126 ptat_stage_2.bot.t6 ptat_stage_2.bot.n0 54.8566
+R127 ptat_stage_2.bot.t0 ptat_stage_2.bot.n1 82.2723
+R128 ptat_stage_2.bot.t0 ptat_stage_2.bot.n0 35.0682
+R129 ptat_stage_2.bot.n1 ptat_stage_2.bot.n0 40.5125
+R130 ptat_stage_0.top_prev.n1 ptat_stage_0.top_prev.n0 78.9034
+R131 ptat_stage_0.top_prev.n0 ptat_stage_0.top_prev.t6 20.2305
+R132 ptat_stage_0.top_prev.t2 ptat_stage_0.top_prev.t5 135.899
+R133 ptat_stage_0.top_prev.t2 ptat_stage_0.top_prev.n0 75.136
+R134 ptat_stage_0.top_prev.t5 ptat_stage_0.top_prev.n0 75.4618
+R135 ptat_stage_0.top_prev.t1 ptat_stage_0.top_prev.t4 140.21
+R136 ptat_stage_0.top_prev.t1 ptat_stage_0.top_prev.n1 72.7547
+R137 ptat_stage_0.top_prev.t4 ptat_stage_0.top_prev.n1 72.8007
+R138 ptat_stage_0.top_prev.t0 ptat_stage_0.top_prev.t3 123.374
+R139 ptat_stage_0.top_prev.t0 ptat_stage_0.top_prev.n1 84.762
+R140 ptat_stage_0.top_prev.t3 ptat_stage_0.top_prev.n1 84.8156
+R141 ptat_stage_0.top.t2 ptat_stage_0.top.n0 97.9523
+R142 ptat_stage_0.top.t0 ptat_stage_0.top.t2 35.7089
+R143 ptat_stage_0.top.n0 ptat_stage_0.top.t4 20.2305
+R144 ptat_stage_0.top.t1 ptat_stage_0.top.t3 135.899
+R145 ptat_stage_0.top.t1 ptat_stage_0.top.n0 75.136
+R146 ptat_stage_0.top.t3 ptat_stage_0.top.n0 75.4618
+R147 ptat_stage_0.bot_prev.n1 ptat_stage_0.bot_prev.t5 35.7858
+R148 ptat_stage_0.bot_prev.t2 ptat_stage_0.bot_prev.n1 35.6312
+R149 ptat_stage_0.bot_prev.t3 ptat_stage_0.bot_prev.t6 81.8707
+R150 ptat_stage_0.bot_prev.t3 ptat_stage_0.bot_prev.n0 279.553
+R151 ptat_stage_0.bot_prev.t6 ptat_stage_0.bot_prev.n0 279.731
+R152 ptat_stage_0.bot_prev.t4 ptat_stage_0.bot_prev.t7 205.424
+R153 ptat_stage_0.bot_prev.t4 ptat_stage_0.bot_prev.n0 54.6197
+R154 ptat_stage_0.bot_prev.t7 ptat_stage_0.bot_prev.n0 54.8566
+R155 ptat_stage_0.bot_prev.t0 ptat_stage_0.bot_prev.n1 82.2723
+R156 ptat_stage_0.bot_prev.t0 ptat_stage_0.bot_prev.n0 35.0682
+R157 ptat_stage_0.bot_prev.n1 ptat_stage_0.bot_prev.n0 40.5125
+R158 gnd.n37 gnd.t77 331500
+R159 gnd.n33 gnd.t76 331500
+R160 gnd.n36 gnd.t81 55833.3
+R161 gnd.n35 gnd.t80 55833.3
+R162 gnd.n6 gnd.t72 6686.38
+R163 gnd.n39 gnd.n7 4013.2
+R164 gnd.t44 gnd.n7 3812.78
+R165 gnd.n38 gnd.n37 3612.68
+R166 gnd.t7 gnd.n39 3600.96
+R167 gnd.n37 gnd.n7 3404.03
+R168 gnd.t34 gnd.n21 3292.53
+R169 gnd.n26 gnd.n11 2787.06
+R170 gnd.n8 gnd.t7 2146.99
+R171 gnd.t22 gnd.n16 1901.04
+R172 gnd.t26 gnd.n32 1772.41
+R173 gnd.n30 gnd.n29 1372.77
+R174 gnd.n23 gnd.n12 1348.03
+R175 gnd.n24 gnd.t11 1348.03
+R176 gnd.n28 gnd.n27 1346.57
+R177 gnd.n31 gnd.n30 1344.08
+R178 gnd.n19 gnd.n18 1326.88
+R179 gnd.n36 gnd.n35 1322.22
+R180 gnd.n33 gnd.n7 1196.61
+R181 gnd.t70 gnd.t44 1189.67
+R182 gnd.n20 gnd.n19 1045.53
+R183 gnd.t11 gnd.t13 1018.69
+R184 gnd.t13 gnd.t15 1018.69
+R185 gnd.t71 gnd.n38 1001.98
+R186 gnd.n24 gnd.t18 922.12
+R187 gnd.n35 gnd.t79 762.024
+R188 gnd.n22 gnd.t34 659.87
+R189 gnd.n18 gnd.t31 464.433
+R190 gnd.n40 gnd.n6 151.308
+R191 gnd.t57 gnd.t61 138.79
+R192 gnd.t56 gnd.t58 137.812
+R193 gnd.t58 gnd.t62 137.812
+R194 gnd.t61 gnd.t7 67.6285
+R195 gnd.n32 gnd.n8 41.6451
+R196 gnd.t45 gnd.t40 33.5752
+R197 gnd.n58 gnd.n57 4.93627
+R198 gnd.n60 gnd.n59 4.94662
+R199 gnd.n62 gnd.n61 4.75198
+R200 gnd.n64 gnd.n63 1.72628
+R201 gnd.n29 gnd.n28 2.10768
+R202 gnd.t2 gnd.t41 0.54834
+R203 gnd.n76 gnd.t2 0.499405
+R204 gnd.t2 gnd.n5 0.47973
+R205 gnd.n4 gnd 0.491506
+R206 gnd.n4 gnd.n76 1.24078
+R207 gnd gnd.n76 0.465239
+R208 gnd.n4 gnd.n5 1.06162
+R209 gnd.n5 gnd 0.49049
+R210 gnd.n76 gnd.t0 0.631113
+R211 gnd.t36 gnd.t42 25.2395
+R212 gnd.t36 gnd.n40 637.867
+R213 gnd.t11 gnd.t18 1718.85
+R214 gnd.t11 gnd.n40 1650.04
+R215 gnd.t18 gnd.n40 850.811
+R216 gnd.t40 gnd.n39 4251.67
+R217 gnd.t40 gnd.n6 3850.99
+R218 gnd.n39 gnd.n6 339741
+R219 gnd.n9 gnd.t26 3585.83
+R220 gnd.n8 gnd.t57 1289.65
+R221 gnd.n8 gnd.t55 4490.48
+R222 gnd.t57 gnd.t55 142.203
+R223 gnd.n10 gnd.n32 3431.35
+R224 gnd.n20 gnd.n31 12.0904
+R225 gnd.n20 gnd.n15 7860.18
+R226 gnd.n31 gnd.n15 1661.13
+R227 gnd.n13 gnd.n29 2700
+R228 gnd.n13 gnd.n23 2785.71
+R229 gnd.n29 gnd.n23 16.3651
+R230 gnd.n10 gnd.n28 2788.62
+R231 gnd.n27 gnd.n25 1758.11
+R232 gnd.t15 gnd.n26 242116
+R233 gnd.t7 gnd.n10 1779.51
+R234 gnd.t7 gnd.n11 1521.76
+R235 gnd.n21 gnd.t31 360.397
+R236 gnd.n21 gnd.n22 539.102
+R237 gnd.t31 gnd.n22 36752.2
+R238 gnd.n16 gnd.n18 5.45705
+R239 gnd.n16 gnd.t20 2711.02
+R240 gnd.n18 gnd.t20 1637.08
+R241 gnd.t22 gnd.n14 2602.12
+R242 gnd.n14 gnd.t24 1958.32
+R243 gnd.n18 gnd.t28 804.708
+R244 gnd.n13 gnd.n20 40848.7
+R245 gnd.n13 gnd.n21 1900.46
+R246 gnd.n20 gnd.n21 6.63364
+R247 gnd.n12 gnd.n25 2705.46
+R248 gnd.n12 gnd.n24 2778.32
+R249 gnd.n25 gnd.n24 5.45605
+R250 gnd.n26 gnd.n27 2629.16
+R251 gnd.t55 gnd.t39 1160.49
+R252 gnd.t55 gnd.t26 1204.54
+R253 gnd.t39 gnd.t26 17778.7
+R254 gnd.t56 gnd.t38 1159.51
+R255 gnd.t56 gnd.t39 1355.09
+R256 gnd.t38 gnd.t39 20288.2
+R257 gnd.n38 gnd.t78 339349
+R258 gnd.n37 gnd.t75 425017
+R259 gnd.n37 gnd.t81 155442
+R260 gnd.t75 gnd.t81 122704
+R261 gnd.t78 gnd.t75 261935
+R262 gnd.n35 gnd.t76 233016
+R263 gnd.n35 gnd.t73 246617
+R264 gnd.t76 gnd.t73 295185
+R265 gnd.n34 gnd.t45 1019.75
+R266 gnd.n34 gnd.n6 1094.75
+R267 gnd.t45 gnd.n6 718.856
+R268 gnd.t74 gnd.t80 122704
+R269 gnd.t74 gnd.n33 425017
+R270 gnd.t80 gnd.n33 155442
+R271 gnd.n33 gnd.n34 2589.28
+R272 gnd.n33 gnd.t73 441253
+R273 gnd.n34 gnd.t73 5364.96
+R274 gnd.t77 gnd.t74 295185
+R275 gnd.t77 gnd.n36 233016
+R276 gnd.t74 gnd.n36 246617
+R277 gnd.t38 gnd.t71 2192.9
+R278 gnd.t38 gnd.t70 14675.5
+R279 gnd.t71 gnd.t70 655.75
+R280 gnd.t62 gnd.t70 5595.87
+R281 gnd.t62 gnd.n39 1407.05
+R282 gnd.t70 gnd.n39 107264
+R283 gnd.t72 gnd.n40 9799.11
+R284 gnd.t41 gnd.n4 0.655909
+R285 gnd.t41 gnd.t46 4.62799
+R286 gnd.n4 gnd.t46 8.09471
+R287 gnd.n42 gnd 43.7834
+R288 gnd.n54 gnd.n53 2.52306
+R289 gnd.n51 gnd.n50 2.99429
+R290 gnd.n48 gnd.n47 3.00168
+R291 gnd.n45 gnd.n44 2.76063
+R292 gnd.n56 gnd.n72 0.10765
+R293 gnd.n71 gnd.n70 3.0692
+R294 gnd.n65 gnd.n64 2.03135
+R295 gnd.n66 gnd.n61 3.34963
+R296 gnd.n67 gnd.n59 4.22559
+R297 gnd.n68 gnd.n57 4.22281
+R298 gnd.n72 gnd.n55 4.69964
+R299 gnd.n74 gnd.n3 1.37664
+R300 gnd.n41 gnd 26.6184
+R301 gnd.t41 gnd.t0 1.37707
+R302 gnd.t41 gnd.t4 0.495331
+R303 gnd.t0 gnd.t4 0.445106
+R304 gnd.n26 gnd.t7 170945
+R305 gnd.t15 gnd.t7 1215.97
+R306 gnd.n11 gnd.n28 877629
+R307 gnd.t7 gnd.n28 33241.7
+R308 gnd.n16 gnd.n14 2321.22
+R309 gnd.t22 gnd.t24 4835.56
+R310 gnd.n16 gnd.n15 6324.65
+R311 gnd.n14 gnd.n15 3762.06
+R312 gnd.t24 gnd.n17 2681.62
+R313 gnd.n17 gnd.t22 961.457
+R314 gnd.n17 gnd.t20 603.376
+R315 gnd.n17 gnd.n18 3721.06
+R316 gnd.n17 gnd.t28 1225.9
+R317 gnd.t28 gnd.t20 7012.32
+R318 gnd.n22 gnd.n23 325.233
+R319 gnd.n22 gnd.t9 131024
+R320 gnd.n23 gnd.t9 1367.37
+R321 gnd.n23 gnd.n24 1123.78
+R322 gnd.n22 gnd.n24 65383.7
+R323 gnd.n24 gnd.t9 1371.14
+R324 gnd.t13 gnd.n25 10641.7
+R325 gnd.n25 gnd.n26 2437.39
+R326 gnd.t13 gnd.n26 3540.35
+R327 gnd.n9 gnd.n31 2789.94
+R328 gnd.n31 gnd.n32 8163.81
+R329 gnd.n9 gnd.n32 1838.52
+R330 gnd.t75 gnd.n38 3.22679e+07
+R331 gnd.t75 gnd.n36 313715
+R332 gnd.t78 gnd.n36 294694
+R333 gnd.n38 gnd.n36 154489
+R334 gnd.t72 gnd.n34 9179.56
+R335 gnd.n34 gnd.t79 158928
+R336 gnd.t72 gnd.t79 142059
+R337 gnd.t7 gnd.n40 5751.14
+R338 gnd.n40 gnd.t42 1278.2
+R339 gnd.t72 gnd.t42 1030.04
+R340 gnd.n44 gnd.n43 1.33492
+R341 gnd.n47 gnd.n46 2.99429
+R342 gnd.n50 gnd.n49 3.00168
+R343 gnd.n53 gnd.n52 2.95658
+R344 gnd.n56 gnd.n55 4.73412
+R345 gnd.n73 gnd.n56 1.65631
+R346 gnd.n73 gnd.n55 8.9738
+R347 gnd.n70 gnd.n69 3.75154
+R348 gnd.n74 gnd.n73 0.394887
+R349 gnd.n3 gnd.n73 5.35686
+R350 gnd.n31 gnd.n10 126754
+R351 gnd.n75 gnd.n1 2.01126
+R352 gnd.n17 gnd.t26 3176.76
+R353 gnd.t22 gnd.t26 5728.41
+R354 gnd.t24 gnd.t26 3434.14
+R355 gnd.t24 gnd.n9 226320
+R356 gnd.n14 gnd.t26 138497
+R357 gnd.n14 gnd.n9 66009.9
+R358 gnd.t72 gnd.t36 2282.47
+R359 gnd.t72 gnd.t46 6692.69
+R360 gnd.n40 gnd.t46 3739.93
+R361 gnd.t42 gnd.t46 77.4501
+R362 gnd.t36 gnd.t46 77.2109
+R363 gnd.n76 gnd.t4 1.3859
+R364 gnd.n43 gnd.n45 0.440262
+R365 gnd.n45 gnd.n46 0.932468
+R366 gnd.n46 gnd.n48 0.448674
+R367 gnd.n48 gnd.n49 0.932665
+R368 gnd.n49 gnd.n51 0.448674
+R369 gnd.n51 gnd.n52 0.932468
+R370 gnd.n52 gnd.n54 0.442057
+R371 gnd.n63 gnd.n65 0.371015
+R372 gnd.n65 gnd.n66 1.02778
+R373 gnd.n62 gnd.n66 0.402253
+R374 gnd.n61 gnd.n67 7.59578
+R375 gnd.n66 gnd.n67 2.05127
+R376 gnd.n60 gnd.n67 0.407123
+R377 gnd.n59 gnd.n68 7.59578
+R378 gnd.n67 gnd.n68 2.05127
+R379 gnd.n58 gnd.n68 0.406914
+R380 gnd.n57 gnd.n69 7.24672
+R381 gnd.n68 gnd.n69 1.97453
+R382 gnd.n69 gnd.n71 0.45273
+R383 gnd.n71 gnd.n56 1.65554
+R384 gnd.n55 gnd.n74 17.176
+R385 gnd.n72 gnd.n74 3.01861
+R386 gnd.n5 gnd.t0 0.885223
+R387 gnd.n76 gnd.n5 4.85831
+R388 gnd.n5 gnd.t4 1.19856
+R389 gnd.n42 gnd.n41 2.28715
+R390 gnd.n45 gnd.n47 8.21764
+R391 gnd.n45 gnd.n48 13.9504
+R392 gnd.n48 gnd.n50 8.21752
+R393 gnd.n48 gnd.n51 13.9572
+R394 gnd.n51 gnd.n53 8.21764
+R395 gnd.n51 gnd.n54 13.9504
+R396 gnd.n54 gnd.n3 2.25397
+R397 gnd.n68 gnd.n60 1.13995
+R398 gnd.n57 gnd.n60 29.1229
+R399 gnd.n60 gnd.n58 7.49463
+R400 gnd.n67 gnd.n62 1.13995
+R401 gnd.n59 gnd.n62 29.1229
+R402 gnd.n62 gnd.n60 7.49463
+R403 gnd.n69 gnd.n58 1.07671
+R404 gnd.n68 gnd.n70 53.9088
+R405 gnd.n58 gnd.n70 26.5361
+R406 gnd.n57 gnd.n70 0.308062
+R407 gnd.n57 gnd.n71 110.793
+R408 gnd.n68 gnd.n71 37.0663
+R409 gnd.n58 gnd.n71 13.6271
+R410 gnd.n71 gnd.n72 1.70892
+R411 gnd.n71 gnd.n55 8.86391
+R412 gnd.n74 gnd.n56 4.50568
+R413 gnd.n72 gnd.n73 2.20975
+R414 gnd.n56 gnd.n3 80.0368
+R415 gnd.n72 gnd.n3 63.6775
+R416 gnd.n55 gnd.n3 0.228506
+R417 gnd.n3 gnd.n52 33.1072
+R418 gnd.n3 gnd.n53 0.488447
+R419 gnd.n54 gnd.n49 176.69
+R420 gnd.n54 gnd.n50 119.99
+R421 gnd.n53 gnd.n49 119.99
+R422 gnd.n53 gnd.n50 0.479746
+R423 gnd.n52 gnd.n49 13.9504
+R424 gnd.n52 gnd.n50 8.21763
+R425 gnd.n51 gnd.n46 176.815
+R426 gnd.n51 gnd.n47 118.906
+R427 gnd.n50 gnd.n46 118.906
+R428 gnd.n50 gnd.n47 0.479735
+R429 gnd.n49 gnd.n46 13.9572
+R430 gnd.n49 gnd.n47 8.21752
+R431 gnd.n48 gnd.n43 176.69
+R432 gnd.n48 gnd.n44 119.99
+R433 gnd.n47 gnd.n43 119.99
+R434 gnd.n47 gnd.n44 0.479746
+R435 gnd.n46 gnd.n43 13.9504
+R436 gnd.n46 gnd.n44 8.21763
+R437 gnd.n53 gnd.n73 316.784
+R438 gnd.n53 gnd.n74 41.1169
+R439 gnd.n52 gnd.n73 559.394
+R440 gnd.n52 gnd.n74 72.607
+R441 gnd.n54 gnd.n73 38.0296
+R442 gnd.n54 gnd.n74 4.93638
+R443 gnd.n55 gnd.n69 131.004
+R444 gnd.n55 gnd.n70 0.479983
+R445 gnd.n72 gnd.n69 21.6394
+R446 gnd.n72 gnd.n70 14.6955
+R447 gnd.n56 gnd.n69 28.8403
+R448 gnd.n56 gnd.n70 14.8821
+R449 gnd.n66 gnd.n63 8.1413
+R450 gnd.n66 gnd.n64 8.89586
+R451 gnd.n1 gnd.n63 80.0268
+R452 gnd.n75 gnd.n63 31.9939
+R453 gnd.n60 gnd.n66 20.3854
+R454 gnd.n60 gnd.n61 60.9322
+R455 gnd.n59 gnd.n66 57.7392
+R456 gnd.n59 gnd.n61 0.308101
+R457 gnd.n58 gnd.n67 20.3854
+R458 gnd.n58 gnd.n59 60.9322
+R459 gnd.n57 gnd.n67 57.7392
+R460 gnd.n57 gnd.n59 0.308101
+R461 gnd.n42 gnd.n43 15.6247
+R462 gnd.n42 gnd.n44 5.8244
+R463 gnd.n42 gnd.n45 229.666
+R464 gnd.n75 gnd.n65 61.0907
+R465 gnd.n75 gnd.n64 4.20552
+R466 gnd.n1 gnd.n65 152.808
+R467 gnd.n1 gnd.n64 10.5095
+R468 gnd.n45 gnd.n2 153.819
+R469 gnd.n44 gnd.n2 3.24074
+R470 gnd.n43 gnd.n2 10.4664
+R471 gnd.n1 gnd.n0 1.55023
+R472 gnd.n75 gnd.n0 32.8985
+R473 gnd.n65 gnd.n0 65.164
+R474 gnd.n63 gnd.n0 34.12
+R475 gnd.n64 gnd.n0 2.46852
+R476 gnd.n41 gnd.n2 2.64881
+R477 gnd.n62 gnd.n65 8.1413
+R478 gnd.n62 gnd.n64 67.6602
+R479 gnd.n62 gnd.n63 53.5742
+R480 gnd.n61 gnd.n65 8.89586
+R481 gnd.n61 gnd.n64 0.47992
+R482 gnd.n61 gnd.n63 67.6602
+R483 gnd.n2 gnd.n42 8.86748
+R484 gnd.n45 gnd.n41 982.355
+R485 gnd.n44 gnd.n41 24.8996
+R486 gnd.n43 gnd.n41 66.8303
+R487 gnd.n0 gnd.n2 6.30048
+R488 gnd.n0 gnd.n41 17.0042
+R489 gnd.n41 gnd.n1 44.5281
+R490 gnd.n2 gnd.n1 22.0231
+R491 gnd.n1 gnd 70.6078
+R492 gnd.n75 gnd 118.293
+R493 gnd.n75 gnd.n41 171.085
+R494 gnd gnd.n3 5.61414
+R495 gnd.n42 gnd.n75 132.785
+R496 gnd.n42 gnd.n3 4.34627
+R497 gnd.n75 gnd.n3 3.92384
+R498 gnd gnd.n2 25.5952
+R499 gnd gnd.n0 27.0007
+R500 gnd.n75 gnd.n2 85.2836
+R501 gnd.n41 gnd.n3 19.4001
+R502 gnd.n2 gnd.n3 7.4268
+R503 gnd.n0 gnd.n3 7.83461
+R504 gnd.n1 gnd.n3 26.5183
+R505 ctat_div_0.vctat.n1 ctat_div_0.vctat.n0 68.2659
+R506 ctat_div_0.vctat.n2 ctat_div_0.vctat.t4 35.7858
+R507 ctat_div_0.vctat.t0 ctat_div_0.vctat.n2 35.6312
+R508 ctat_div_0.vctat.t1 ctat_div_0.vctat.t5 123.374
+R509 ctat_div_0.vctat.t1 ctat_div_0.vctat.n0 84.762
+R510 ctat_div_0.vctat.t5 ctat_div_0.vctat.n0 84.8156
+R511 ctat_div_0.vctat.t3 ctat_div_0.vctat.t7 140.21
+R512 ctat_div_0.vctat.t3 ctat_div_0.vctat.n0 72.7547
+R513 ctat_div_0.vctat.t7 ctat_div_0.vctat.n0 72.8007
+R514 ctat_div_0.vctat.t2 ctat_div_0.vctat.t6 129.482
+R515 ctat_div_0.vctat.t2 ctat_div_0.vctat.n1 79.6015
+R516 ctat_div_0.vctat.t6 ctat_div_0.vctat.n1 79.6518
+R517 ctat_div_0.vctat.n1 ctat_div_0.vctat.t8 64.8993
+R518 ctat_div_0.vctat.n1 ctat_div_0.vctat.n2 55.6156
+R519 ctat_div_0.vctat.t8 ctat_div_0.vctat.n2 204.303
+R520 bjt_pair_0.vbe2.n0 bjt_pair_0.vbe2.t17 2.22179
+R521 bjt_pair_0.vbe2.t9 bjt_pair_0.vbe2.t11 150.064
+R522 bjt_pair_0.vbe2.t9 bjt_pair_0.vbe2.n0 68.236
+R523 bjt_pair_0.vbe2.t11 bjt_pair_0.vbe2.n0 68.1006
+R524 bjt_pair_0.vbe2.t8 bjt_pair_0.vbe2.t10 82.7759
+R525 bjt_pair_0.vbe2.t8 bjt_pair_0.vbe2.n0 260.12
+R526 bjt_pair_0.vbe2.t10 bjt_pair_0.vbe2.n0 260.284
+R527 bjt_pair_0.vbe2 bjt_pair_0.vbe2.t10 0.0005
+R528 bjt_pair_0.vbe1.n0 bjt_pair_0.vbe1.t6 6.72179
+R529 bjt_pair_0.vbe1.t2 bjt_pair_0.vbe1.t4 180.24
+R530 bjt_pair_0.vbe1.t2 bjt_pair_0.vbe1.n0 59.227
+R531 bjt_pair_0.vbe1.t4 bjt_pair_0.vbe1.n0 59.1095
+R532 bjt_pair_0.vbe1.t1 bjt_pair_0.vbe1.t3 82.5447
+R533 bjt_pair_0.vbe1.t1 bjt_pair_0.vbe1.n0 264.293
+R534 bjt_pair_0.vbe1.t3 bjt_pair_0.vbe1.n0 265.44
+R535 bjt_pair_0.vbe1 bjt_pair_0.vbe1.t3 0.0005
+C233 vref gnd 0.1f
+C234 vdd gnd 1.74509f
+C235 vp1 gnd 1.8261f
+C236 vp2 gnd 1.1049f
+C237 vdd2x gnd 0.21909p
+C238 m5_20716_15009# gnd 0.03388f
+C239 m5_20716_16311# gnd 0.02256f
+C240 m5_20716_17689# gnd 0.0309f
+C241 m5_20716_21249# gnd 0.03868f
+C242 m5_20716_22551# gnd 0.02432f
+C243 m5_20716_27489# gnd 0.04755f
+C244 m5_20716_28791# gnd 0.02646f
+C245 m5_20716_30169# gnd 0.02284f
+C246 m5_16316_26351# gnd 0.05019f
+C247 m5_16316_28151# gnd 0.06535f
+C248 m5_16316_29951# gnd 0.0316f
+C249 m4_20716_15009# gnd 0.04113f
+C250 m4_20716_16311# gnd 0.03049f
+C251 m4_20716_17689# gnd 0.04063f
+C252 m4_20716_21249# gnd 0.04538f
+C253 m4_20716_22551# gnd 0.03311f
+C254 m4_16316_26351# gnd 0.0607f
+C255 m4_20716_27489# gnd 0.05196f
+C256 m4_16316_28151# gnd 0.06603f
+C257 m4_20716_28791# gnd 0.03509f
+C258 m4_16316_29951# gnd 0.03307f
+C259 m4_20716_30169# gnd 0.0334f
+C260 sc_bias_1.Ll_1.B gnd 14.419f ; **FLOATING
+C261 sc_bias_1.Ll_0.A gnd 9.0088f ; **FLOATING
+C262 ptat_stage_0.bot gnd 8.51425f ; **FLOATING
+C263 sc_bias_0.Ll_1.B gnd 14.2194f ; **FLOATING
+C264 sc_bias_0.Ll_0.A gnd 9.0486f ; **FLOATING
+C265 ctat_div_0.Ll_1.B gnd 10.392f ; **FLOATING
+C266 bjt_pair_0.vbe1 gnd 32.9153f ; **FLOATING
+C267 bjt_pair_0.vbe2 gnd 40.1875f ; **FLOATING
+C268 vdd2x gnd 0.01579f ; **FLOATING
+C269 vdd2x gnd 0.01265f ; **FLOATING
+C270 vdd2x gnd 0.0154f ; **FLOATING
+C271 vdd2x gnd 0.03673f ; **FLOATING
+C272 vdd2x gnd 0.01087f ; **FLOATING
+C273 vdd2x gnd 0.01286f ; **FLOATING
+C274 bjt_pair_0.vbe1.t6 gnd 32.2209f ; **FLOATING
+C275 bjt_pair_0.vbe1.n0 gnd 0.50592f ; **FLOATING
+C276 bjt_pair_0.vbe1.t1 gnd 0.08989f ; **FLOATING
+C277 bjt_pair_0.vbe2.t17 gnd 38.2431f ; **FLOATING
+C278 bjt_pair_0.vbe2.t9 gnd 0.10066f ; **FLOATING
+C279 bjt_pair_0.vbe2.t11 gnd 0.1008f ; **FLOATING
+C280 bjt_pair_0.vbe2.n0 gnd 1.57333f ; **FLOATING
+C281 bjt_pair_0.vbe2.t8 gnd 0.08483f ; **FLOATING
+C282 ctat_div_0.vctat.n0 gnd 0.09748f ; **FLOATING
+C283 ctat_div_0.vctat.n1 gnd 0.11897f ; **FLOATING
+C284 ctat_div_0.vctat.t8 gnd 18.7837f ; **FLOATING
+C285 ctat_div_0.vctat.n2 gnd 0.03592f ; **FLOATING
+C286 ptat_stage_0.bot_prev.t0 gnd 10.9009f ; **FLOATING
+C287 ptat_stage_0.bot_prev.t3 gnd 0.10493f ; **FLOATING
+C288 ptat_stage_0.bot_prev.t6 gnd 0.10482f ; **FLOATING
+C289 ptat_stage_0.bot_prev.n0 gnd 0.29468f ; **FLOATING
+C290 ptat_stage_0.bot_prev.n1 gnd 0.0265f ; **FLOATING
+C291 ptat_stage_0.top.t4 gnd 7.89978f ; **FLOATING
+C292 ptat_stage_0.top.n0 gnd 0.10388f ; **FLOATING
+C293 ptat_stage_0.top.t2 gnd 0.08042f ; **FLOATING
+C294 ptat_stage_0.top_prev.t6 gnd 8.46607f ; **FLOATING
+C295 ptat_stage_0.top_prev.n0 gnd 0.08877f ; **FLOATING
+C296 ptat_stage_0.top_prev.n1 gnd 0.11641f ; **FLOATING
+C297 ptat_stage_2.bot.t0 gnd 11.2985f ; **FLOATING
+C298 ptat_stage_2.bot.t4 gnd 0.10449f ; **FLOATING
+C299 ptat_stage_2.bot.t7 gnd 0.10438f ; **FLOATING
+C300 ptat_stage_2.bot.n0 gnd 0.30331f ; **FLOATING
+C301 ptat_stage_2.bot.n1 gnd 0.02747f ; **FLOATING
+C302 ptat_stage_2.top.t6 gnd 10.6477f ; **FLOATING
+C303 ptat_stage_2.top.n0 gnd 0.10446f ; **FLOATING
+C304 ptat_stage_2.top.n1 gnd 0.14205f ; **FLOATING
+C305 sc_bias_1.vp1b.t4 gnd 0.32577f ; **FLOATING
+C306 sc_bias_1.vp1b.t8 gnd 0.3198f ; **FLOATING
+C307 sc_bias_1.vp1b.t3 gnd 0.37342f ; **FLOATING
+C308 sc_bias_1.vp1b.n0 gnd 2.70276f ; **FLOATING
+C309 sc_bias_1.vp1b.t7 gnd 0.2602f ; **FLOATING
+C310 sc_bias_1.vp1b.t5 gnd 0.25904f ; **FLOATING
+C311 sc_bias_1.vp1b.t6 gnd 0.22872f ; **FLOATING
+C312 sc_bias_1.vp1b.n1 gnd 2.42038f ; **FLOATING
+C313 sc_bias_1.vp1b.t2 gnd 0.52556f ; **FLOATING
+C314 sc_bias_1.vp1b.t0 gnd 0.40956f ; **FLOATING
+C315 sc_bias_1.vp1b.t1 gnd 0.06729f ; **FLOATING
+C316 sc_bias_1.vp2b.n0 gnd 3.3474f ; **FLOATING
+C317 sc_bias_1.vp2b.t13 gnd 0.25702f ; **FLOATING
+C318 sc_bias_1.vp2b.t10 gnd 0.2854f ; **FLOATING
+C319 sc_bias_1.vp2b.t7 gnd 0.47681f ; **FLOATING
+C320 sc_bias_1.vp2b.t6 gnd 0.50244f ; **FLOATING
+C321 sc_bias_1.vp2b.n1 gnd 2.2078f ; **FLOATING
+C322 sc_bias_1.vp2b.t12 gnd 0.33815f ; **FLOATING
+C323 sc_bias_1.vp2b.t9 gnd 0.33028f ; **FLOATING
+C324 sc_bias_1.vp2b.t5 gnd 0.40222f ; **FLOATING
+C325 sc_bias_1.vp2b.t3 gnd 0.39161f ; **FLOATING
+C326 sc_bias_1.vp2b.t11 gnd 0.33815f ; **FLOATING
+C327 sc_bias_1.vp2b.t8 gnd 0.33028f ; **FLOATING
+C328 sc_bias_1.vp2b.n2 gnd 1.71002f ; **FLOATING
+C329 sc_bias_1.vp2b.t4 gnd 0.4547f ; **FLOATING
+C330 sc_bias_1.vp2b.t2 gnd 0.44237f ; **FLOATING
+C331 sc_bias_1.vp2b.n3 gnd 1.86282f ; **FLOATING
+C332 sc_bias_1.vp2b.t0 gnd 0.22954f ; **FLOATING
+C333 sc_bias_1.vp2b.t1 gnd 0.14457f ; **FLOATING
+C334 vdd.t3 gnd 0.03958f ; **FLOATING
+C335 vdd.t6 gnd 0.05362f ; **FLOATING
+C336 vdd.t1 gnd 0.0807f ; **FLOATING
+C337 vdd.t4 gnd 0.07742f ; **FLOATING
+C338 vdd.n0 gnd 2.9676f ; **FLOATING
+C339 vdd.t2 gnd 0.03958f ; **FLOATING
+C340 vdd.t7 gnd 0.05362f ; **FLOATING
+C341 vdd.t0 gnd 0.0807f ; **FLOATING
+C342 vdd.t5 gnd 0.07742f ; **FLOATING
+C343 vdd.n1 gnd 2.69902f ; **FLOATING
+C344 vp1.n0 gnd 3.87262f ; **FLOATING
+C345 vp1.t8 gnd 0.15957f ; **FLOATING
+C346 vp1.t7 gnd 0.16436f ; **FLOATING
+C347 vp1.t2 gnd 0.67539f ; **FLOATING
+C348 vp1.t0 gnd 0.73087f ; **FLOATING
+C349 vp1.t4 gnd 0.62382f ; **FLOATING
+C350 vp1.t11 gnd 0.68781f ; **FLOATING
+C351 vp1.t3 gnd 0.62754f ; **FLOATING
+C352 vp1.t1 gnd 0.68074f ; **FLOATING
+C353 vp1.n1 gnd 5.26473f ; **FLOATING
+C354 vp1.t10 gnd 0.60702f ; **FLOATING
+C355 vp1.t9 gnd 0.75811f ; **FLOATING
+C356 vp1.n2 gnd 2.27474f ; **FLOATING
+C357 vp1.t5 gnd 0.39278f ; **FLOATING
+C358 vp1.t6 gnd 0.22839f ; **FLOATING
+C359 vp1.n3 gnd 1.37814f ; **FLOATING
+C360 vp2.t8 gnd 0.23312f ; **FLOATING
+C361 vp2.t14 gnd 0.47211f ; **FLOATING
+C362 vp2.t11 gnd 0.40696f ; **FLOATING
+C363 vp2.t5 gnd 0.46768f ; **FLOATING
+C364 vp2.t4 gnd 0.49512f ; **FLOATING
+C365 vp2.n0 gnd 3.2127f ; **FLOATING
+C366 vp2.t13 gnd 0.50838f ; **FLOATING
+C367 vp2.t10 gnd 0.42674f ; **FLOATING
+C368 vp2.t3 gnd 0.41658f ; **FLOATING
+C369 vp2.t1 gnd 0.42732f ; **FLOATING
+C370 vp2.n1 gnd 3.47281f ; **FLOATING
+C371 vp2.t12 gnd 0.46301f ; **FLOATING
+C372 vp2.t9 gnd 0.402f ; **FLOATING
+C373 vp2.n2 gnd 2.68587f ; **FLOATING
+C374 vp2.t2 gnd 0.40144f ; **FLOATING
+C375 vp2.t0 gnd 0.41167f ; **FLOATING
+C376 vp2.n3 gnd 2.9815f ; **FLOATING
+C377 vp2.t6 gnd 0.45114f ; **FLOATING
+C378 vp2.t7 gnd 0.26589f ; **FLOATING
+C379 vp2.n4 gnd 2.42344f ; **FLOATING
+C380 vref.t2 gnd 36.425f ; **FLOATING
+C381 vref.n0 gnd 0.06967f ; **FLOATING
+.ends
