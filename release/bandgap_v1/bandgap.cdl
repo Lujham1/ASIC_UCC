@@ -1,0 +1,126 @@
+.SUBCKT sg13g2_antennanp A VDD VSS
+*.PININFO A:I VDD:B VSS:B
+DD1 VSS A dantenna m=1 w=780n l=780n a=608.4f p=3.12u
+DD0 A VDD dpantenna m=1 w=1.05u l=1.34u a=1.407p p=4.78u
+.ENDS
+
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/bandgap.sch
+.subckt bandgap vdd vp1 vp2 vref vdd2x gnd
+*.PININFO vdd:I vp1:I vp2:I vref:O vdd2x:B gnd:B
+x_fase vp1 vp2 vp1b vp2b vdd2x gnd fase_gen
+x_bias1 vdd vp1 vp1b vp2 vp2b vbe1 vdd2x gnd sc_bias
+x_bias2 vdd vp1 vp1b vp2 vp2b vbe2 vdd2x gnd sc_bias
+x_bjt vbe1 vbe2 gnd bjt_pair
+x_ctat vbe1 vp1 vp1b vp2 vp2b vctat vdd2x gnd ctat_div
+x_ptat1 vctat vbe2 vp1 vp1b vp2 vp2b p1t p1b vdd2x gnd ptat_stage
+x_ptat2 p1t p1b vp1 vp1b vp2 vp2b p2t p2b vdd2x gnd ptat_stage
+x_ptat3 p2t p2b vp1 vp1b vp2 vp2b p3t p3b vdd2x gnd ptat_stage
+x_out p3t vp1 vp1b vref vdd2x gnd vref_hold
+x_ant1 vp1 vdd2x gnd sg13g2_antennanp
+x_ant2 vp2 vdd2x gnd sg13g2_antennanp
+.ends
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/fase_gen.sym # of pins=6
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/fase_gen.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/fase_gen.sch
+.subckt fase_gen vp1 vp2 vp1b vp2b vdd2x gnd
+*.PININFO vp1:I vp2:I vp1b:O vp2b:O vdd2x:B gnd:B
+M8 vp1b vp1 vdd2x vdd2x sg13_lv_pmos w=2.0u l=0.13u ng=1 m=1
+M7 vp1b vp1 gnd gnd sg13_lv_nmos w=1u l=0.13u ng=1 m=1
+M16 vp2b vp2 vdd2x vdd2x sg13_lv_pmos w=2.0u l=0.13u ng=1 m=1
+M15 vp2b vp2 gnd gnd sg13_lv_nmos w=1u l=0.13u ng=1 m=1
+.ends
+
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/sc_bias.sym # of pins=8
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/sc_bias.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/sc_bias.sch
+.subckt sc_bias vin vp1 vp1b vp2 vp2b vbe vdd2x gnd
+*.PININFO vin:I vp1:I vp1b:I vp2:I vp2b:I vbe:O vdd2x:B gnd:B
+x1 vin n_top vp1 vp1b vdd2x gnd Ll
+x2 n_top vbe vp2 vp2b vdd2x gnd Ll
+x3 vin n_bot vp2 vp2b vdd2x gnd Ll
+M11 n_bot vp1 gnd gnd sg13_lv_nmos w=2u l=0.130u ng=1 m=1
+Cf n_top n_bot cap_cmim w=36.46e-6 l=36.46e-6 m=1
+CL vbe gnd cap_cmim w=36.46e-6 l=36.46e-6 m=1
+.ends
+
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/bjt_pair.sym # of pins=3
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/bjt_pair.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/bjt_pair.sch
+.subckt bjt_pair vbe1 vbe2 gnd
+*.PININFO vbe1:B vbe2:B gnd:B
+Q1 vbe1 vbe1 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[1] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[2] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[3] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[4] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[5] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[6] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[7] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+Q2[8] vbe2 vbe2 gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[1] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[2] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[3] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[4] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[5] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[6] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[7] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[8] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[9] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[10] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[11] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[12] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[13] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[14] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[15] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+QD[16] gnd gnd gnd gnd npn13G2 Nx=1 le=900n we=70n
+.ends
+
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/ctat_div.sym # of pins=8
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/ctat_div.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/ctat_div.sch
+.subckt ctat_div vbe1 vp1 vp1b vp2 vp2b vctat vdd2x gnd
+*.PININFO vbe1:I vp1:I vp1b:I vp2:I vp2b:I vctat:O vdd2x:B gnd:B
+x7 vbe1 vctat vp2 vp2b vdd2x gnd Ll
+x17 vctat n4 vp1 vp1b vdd2x gnd Ll
+x18 gnd n4 vp2 vp2b vdd2x gnd Ll
+Ca2 vctat gnd cap_cmim w=32.61e-6 l=32.61e-6 m=1
+Ca1 n4 gnd cap_cmim w=25.77e-6 l=25.77e-6 m=1
+.ends
+
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/ptat_stage.sym # of pins=10
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/ptat_stage.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/ptat_stage.sch
+.subckt ptat_stage top_prev bot_prev vp1 vp1b vp2 vp2b top bot vdd2x gnd
+*.PININFO top_prev:B bot_prev:B vp1:I vp1b:I vp2:I vp2b:I top:B bot:B vdd2x:B gnd:B
+xtop top top_prev vp2 vp2b vdd2x gnd Ll
+xbot bot bot_prev vp2 vp2b vdd2x gnd Ll
+xser bot top_prev vp1 vp1b vdd2x gnd Ll
+Cb top bot cap_cmim w=23.04e-6 l=23.04e-6 m=1
+.ends
+
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/vref_hold.sym # of pins=6
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/vref_hold.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/vref_hold.sch
+.subckt vref_hold vin vp1 vp1b vref vdd2x gnd
+*.PININFO vin:B vp1:I vp1b:I vref:O vdd2x:B gnd:B
+x16 vref vin vp1 vp1b vdd2x gnd Ll
+Cref vref gnd cap_cmim w=63.19e-6 l=63.19e-6 m=1
+.ends
+
+
+* expanding   symbol:  Enfoque_A/xschem/celdas/Ll.sym # of pins=6
+** sym_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/Ll.sym
+** sch_path: /home/claude/ASIC_UCC/Enfoque_A/xschem/celdas/Ll.sch
+.subckt Ll A B S Sn vdd gnd
+*.PININFO gnd:B vdd:B B:B Sn:I S:I A:B
+M101 A S B gnd sg13_lv_nmos w=0.15u l=0.13u ng=1 m=1
+M100 B Sn A vdd sg13_lv_pmos w=0.3u l=0.130u ng=1 m=1
+.ends
+
+.end

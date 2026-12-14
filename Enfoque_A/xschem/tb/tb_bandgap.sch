@@ -49,3 +49,11 @@ meas tran VREF_AVG AVG v(vref) FROM=6m TO=8m
 plot v(vp1) v(xbg.p3t)-v(xbg.p1b)
 .endc
 "}
+C {Enfoque_A/xschem/bandgap_pex.sym} 0 300 0 0 {name=xbg_pex spice_ignore=true}
+C {lab_pin.sym} -120 280 0 0 {name=l_p1 sig_type=std_logic lab=vdd}
+C {lab_pin.sym} -120 300 0 0 {name=l_p2 sig_type=std_logic lab=vp1}
+C {lab_pin.sym} -120 320 0 0 {name=l_p3 sig_type=std_logic lab=vp2}
+C {lab_pin.sym} 120 300 2 0 {name=l_p4 sig_type=std_logic lab=vref}
+C {lab_pin.sym} 0 210 0 0 {name=l_p5 sig_type=std_logic lab=vdd2x}
+C {lab_pin.sym} 0 390 0 0 {name=l_p6 sig_type=std_logic lab=0}
+T {Post-layout: poner spice_ignore=true en xbg y false en xbg_pex} -120 420 0 0 0.3 0.3 {}

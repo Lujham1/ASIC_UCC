@@ -93,3 +93,8 @@ C {lab_pin.sym} 260 -80 0 0 {name=l72 sig_type=std_logic lab=vp1b}
 C {lab_pin.sym} 500 -100 2 0 {name=l73 sig_type=std_logic lab=vref}
 C {lab_pin.sym} 380 -190 0 0 {name=l74 sig_type=std_logic lab=vdd2x}
 C {lab_pin.sym} 380 -10 0 0 {name=l75 sig_type=std_logic lab=gnd}
+C {sg13g2_antennanp.sym} -760 -320 0 0 {name=x_ant1 VDD=vdd2x VSS=gnd prefix=sg13g2_ }
+C {lab_pin.sym} -850 -320 0 0 {name=l90 sig_type=std_logic lab=vp1}
+C {sg13g2_antennanp.sym} -760 -270 0 0 {name=x_ant2 VDD=vdd2x VSS=gnd prefix=sg13g2_ }
+C {lab_pin.sym} -850 -270 0 0 {name=l91 sig_type=std_logic lab=vp2}
+T {Diodos de antena de vp1/vp2: std cell sg13g2_antennanp (VDD=vdd2x, VSS=gnd)} -880 -360 0 0 0.3 0.3 {}
