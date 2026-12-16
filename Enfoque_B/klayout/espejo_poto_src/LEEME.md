@@ -24,7 +24,7 @@ dummy   M_in (A)   M_out (B)   M_in (A)   dummy
 
 - Las cinco unidades NMOS son la misma PCell, con la misma orientación (fuente a la izquierda, drenador a la derecha) y sin rotar ni espejar. El centro de `M_in` coincide con el de `M_out`.
 - Las difusiones no se comparten: entre regiones activas vecinas hay 0,22 µm (mínimo `Act.b` = 0,21 µm). Compartir difusión obligaría a espejar unidades vecinas.
-- Las compuertas de `M_in` y `M_out` se unen con una barra de poly arriba de la fila. La barra tiene un contacto sobre el drenador de cada mitad de `M_in`.
+- Cada compuerta de `M_in` y `M_out` tiene su propio `via_stack` de GatPoly a Metal2 (dos contactos), justo arriba de la región activa. Las compuertas se unen por el Metal2 horizontal de `ipoto_in`, sin barra de poly, como en `osc_relax`.
 - Los dummies se agregaron al esquema como `MDN[1:2]`, igual que en `osc_relax`, para que el LVS los reconozca. No conducen y el LVS los junta en paralelo.
 
 ## Alimentación y contactos de cuerpo
@@ -44,7 +44,7 @@ Dirección de las capas: Metal1 vertical, salvo los dos rieles de alimentación;
 
 | Red | Recorrido |
 | --- | --- |
-| `ipoto_in` | Metal2 horizontal a y = 2,85, desde el borde izquierdo hasta el drenador de la segunda mitad de `M_in` |
+| `ipoto_in` | Metal2 horizontal a y = 2,85, desde el borde izquierdo hasta el drenador de la segunda mitad de `M_in`. Toma las tres compuertas con un `via_stack` de GatPoly a Metal2 cada una, y los dos drenadores de `M_in` con Metal1 vertical y una vía a Metal2 |
 | `s_mpmos` | Metal1 vertical del drenador de `M_out` al del PMOS; Metal2 horizontal a y = 3,55 que une compuerta y drenador del PMOS y sale al borde derecho |
 
 Los pines de señal siguen la convención de las celdas de Lautaro: `via_stack` 2 × 2 de Metal2 a Metal5 a 0,35 µm del borde, con un cuadrado de 0,70 × 0,61 µm en Metal4 y en Metal5 (datatype 2) y el texto en los dos (datatype 25). La entrada está a la izquierda y la salida a la derecha.
