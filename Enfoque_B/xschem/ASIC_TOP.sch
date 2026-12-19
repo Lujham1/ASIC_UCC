@@ -8,7 +8,9 @@ E {}
 T {ASIC_TOP - Conversor multisensor a frecuencia (v2, circuito validado)} -1000 -800 0 0 0.4 0.4 {}
 T {VDD siempre encendido; todo el circuito (incluido el decodificador) cuelga de VVDD via x_pwr (EN=1 enciende).
 Modo A B C: 000 potenciostato | 001 Vin (pH) | 010 R sensor NTC | 011 C sensor | 100 calibracion (Rref + C1 + Vbias).
-Vbias = 0.372 V sale de x_ref (ref_vbias), ya no es un pin externo.
+Vbias sale de x_ref (ref_vbias) y ademas va al pin vbias (salvavida): si la referencia
+no da el valor esperado, se fuerza desde afuera. Si no se usa, dejarlo al aire (no a gnd).
+No forzar vbias con el circuito apagado (en=0): conduce por el diodo drenaje-pozo de Mtop hacia vvdd.
 101 prohibido (sel1 y sel2 a la vez). Rref 100k, R_sensor y C_sensor son externos a GND.} -1000 -760 0 0 0.25 0.25 {layer=8}
 C {ipin.sym} -1000 -500 0 0 {name=p1 lab=en}
 C {ipin.sym} -1000 -460 0 0 {name=p2 lab=a}
@@ -22,6 +24,7 @@ C {iopin.sym} -1000 -180 0 0 {name=p9 lab=csens_ext}
 C {opin.sym} -1000 -140 0 0 {name=p10 lab=vrst}
 C {iopin.sym} -1000 -100 0 0 {name=p11 lab=vdd}
 C {iopin.sym} -1000 -60 0 0 {name=p12 lab=gnd}
+C {iopin.sym} -1000 -20 0 0 {name=p13 lab=vbias}
 C {Enfoque_B/xschem/celdas/pwr_sw.sym} -600 -500 0 0 {name=x_pwr}
 N -720 -500 -750 -500 {lab=en}
 C {lab_pin.sym} -750 -500 0 0 {name=l13 sig_type=std_logic lab=en}
@@ -121,8 +124,15 @@ N 330 -290 300 -290 {lab=s_m0}
 C {lab_pin.sym} 300 -290 0 0 {name=l57 sig_type=std_logic lab=s_m0}
 N 330 -270 300 -270 {lab=s_m1}
 C {lab_pin.sym} 300 -270 0 0 {name=l58 sig_type=std_logic lab=s_m1}
-N 570 -300 600 -300 {lab=vrst}
-C {lab_pin.sym} 600 -300 2 0 {name=l59 sig_type=std_logic lab=vrst}
+N 570 -300 600 -300 {lab=vrst_int}
+C {lab_pin.sym} 600 -300 2 0 {name=l59 sig_type=std_logic lab=vrst_int}
+C {sg13g2_buf_4.sym} 900 -300 0 0 {name=x_buf VDD=vvdd VSS=gnd prefix=sg13g2_ }
+N 860 -300 830 -300 {lab=vrst_int}
+C {lab_pin.sym} 830 -300 0 0 {name=l72 sig_type=std_logic lab=vrst_int}
+N 940 -300 970 -300 {lab=vrst}
+C {lab_pin.sym} 970 -300 2 0 {name=l73 sig_type=std_logic lab=vrst}
+T {x_buf: buffer de salida (std cell sg13g2_buf_4, en vvdd). Separa el lazo del oscilador
+(vrst_int maneja la compuerta de Ms1) de la carga del pad vrst.} 700 -380 0 0 0.25 0.25 {layer=8}
 N 450 -400 450 -420 {lab=vvdd}
 C {lab_pin.sym} 450 -420 0 0 {name=l60 sig_type=std_logic lab=vvdd}
 N 450 -200 450 -180 {lab=gnd}
