@@ -183,6 +183,11 @@ if _os.path.exists(OUT):
                 npin+=1
         print('pines del top conservados',npin)
 top.shapes(ly.layer(189,4)).insert(pya.Box(U(-15),U(-15),U(W+15),U(H+15)))
+# ---------------- logo UCC en TM2 (scripts/logo_ucc.py): unico lugar libre de TM2 y MIM, abajo a la izquierda
+LOGO=os.path.join(K,'logo_ucc_barra.gds')
+if os.path.exists(LOGO):
+    sl=pya.Layout(); sl.read(LOGO); KEEP.append(sl); lc=deep_copy(sl,sl.cell('logo_ucc_barra'),ly,{})
+    top.insert(pya.DCellInstArray(lc.cell_index(),pya.DTrans(-13.0,0.5))); print('logo UCC')
 ly.write(OUT)
 print('PG stacks',len(PG),'TV2 de rejilla',nv,'bbox',top.dbbox())
 

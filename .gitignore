@@ -33,3 +33,4 @@ Enfoque_*/sim/*.spice
 
 # Salidas crudas de kpex/Magic (se regeneran con Enfoque_A/pex/run_pex.sh)
 Enfoque_A/pex/out/
+Enfoque_B/pex/out/
